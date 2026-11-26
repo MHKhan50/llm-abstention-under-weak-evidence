@@ -93,3 +93,7 @@ Run a ReAct agent with qwen2.5:3b and llama3.1:8b (Ollama) on clinic questions w
 
 ## Licence
 MIT, see [LICENSE](LICENSE).
+
+## Data licence
+
+Data: CC BY 4.0 ([`DATA_LICENSE.txt`](DATA_LICENSE.txt)); the same licence is used on the Kaggle dataset. Code: MIT.
