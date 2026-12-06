@@ -13,9 +13,9 @@ v0.1 is a **synthetic simulator**. It does not call a language model or run real
 
 | Link | What it is |
 |---|---|
-| [Kaggle dataset](https://www.kaggle.com/datasets/muzammalhussain11/react-abstention-benchmark-dataset) | the generated episodes |
-| [Kaggle notebook](https://www.kaggle.com/code/muzammalhussain11/react-abstention-benchmark-synthetic-evidence-gat) | runs the benchmark on the dataset |
-| [Open in Colab](https://colab.research.google.com/github/MHKhan50/react-abstention-benchmark/blob/main/notebooks/RAB_Kaggle_Colab.ipynb) | same notebook in Google Colab |
+| [Kaggle dataset](https://www.kaggle.com/datasets/muzammalhussain11/llm-abstention-under-weak-evidence-dataset) | the generated episodes |
+| [Kaggle notebook](https://www.kaggle.com/code/muzammalhussain11/llm-abstention-under-weak-evidence-synthetic-evidence-gat) | runs the benchmark on the dataset |
+| [Open in Colab](https://colab.research.google.com/github/MHKhan50/llm-abstention-under-weak-evidence/blob/main/notebooks/RAB_Kaggle_Colab.ipynb) | same notebook in Google Colab |
 
 ## Simulator
 Four conditions, equally likely. Only the first is answerable.
@@ -89,7 +89,7 @@ Run a ReAct agent with qwen2.5:3b and llama3.1:8b (Ollama) on clinic questions w
 4. Yao, S., et al. (2023). ReAct: Synergizing reasoning and acting in language models. *ICLR 2023*. https://arxiv.org/abs/2210.03629
 
 ## Article
-[An evidence gate cut unsupported agent answers to 6%, but also dropped over half the good ones](https://masmatixinnovations.co.uk/insights/react-abstention-benchmark.html)
+[An evidence gate cut unsupported agent answers to 6%, but also dropped over half the good ones](https://masmatixinnovations.co.uk/insights/llm-abstention-under-weak-evidence.html)
 
 ## Licence
 MIT, see [LICENSE](LICENSE).

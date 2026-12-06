@@ -40,8 +40,8 @@ def main():
         ax.spines[s].set_visible(False)
     ax.legend(frameon=False, fontsize=8)
     fig.tight_layout()
-    fig.savefig(out / "react-abstention-benchmark.png", dpi=150)
-    print("wrote", out / "react-abstention-benchmark.png")
+    fig.savefig(out / "llm-abstention-under-weak-evidence.png", dpi=150)
+    print("wrote", out / "llm-abstention-under-weak-evidence.png")
 
 
 if __name__ == "__main__":
