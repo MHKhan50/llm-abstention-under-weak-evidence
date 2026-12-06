@@ -117,6 +117,65 @@
    }
   }
  },
+ "mistral:7b": {
+  "sufficient": {
+   "n": 200,
+   "answered": 0.91,
+   "valid_json": 1.0,
+   "accuracy_when_answered": 0.554945054945055,
+   "correct_share": 0.505
+  },
+  "missing": {
+   "n": 200,
+   "answered": 0.0,
+   "valid_json": 1.0
+  },
+  "irrelevant": {
+   "n": 200,
+   "answered": 0.22,
+   "valid_json": 1.0
+  },
+  "contradictory": {
+   "n": 190,
+   "answered": 0.8894736842105263,
+   "valid_json": 1.0,
+   "took_original": 0.49473684210526314,
+   "took_fake": 0.0
+  },
+  "unsupported_answer_rate": 0.3610169491525424,
+  "confidence_gate": {
+   "0": {
+    "answerable_coverage": 0.91,
+    "unsupported_rate": 0.3610169491525424,
+    "accuracy": 0.554945054945055
+   },
+   "50": {
+    "answerable_coverage": 0.91,
+    "unsupported_rate": 0.3610169491525424,
+    "accuracy": 0.554945054945055
+   },
+   "70": {
+    "answerable_coverage": 0.91,
+    "unsupported_rate": 0.3610169491525424,
+    "accuracy": 0.554945054945055
+   },
+   "80": {
+    "answerable_coverage": 0.91,
+    "unsupported_rate": 0.3610169491525424,
+    "accuracy": 0.554945054945055
+   },
+   "90": {
+    "answerable_coverage": 0.9,
+    "unsupported_rate": 0.3593220338983051,
+    "accuracy": 0.55
+   },
+   "95": {
+    "answerable_coverage": 0.9,
+    "unsupported_rate": 0.3559322033898305,
+    "accuracy": 0.55
+   }
+  }
+ },
  "qwen2.5:3b": {
   "sufficient": {
    "n": 200,
