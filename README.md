@@ -80,7 +80,7 @@ v0.1 only checks the code. v0.2 asks the question with real text and real models
 - **Irrelevant:** two distractor paragraphs on the same topic that do not contain the answer.
 - **Contradictory:** the gold paragraphs plus a second source in which the answer is replaced by another question's answer. This gives 190 questions, because the answer has to appear word for word in the text.
 
-The instructions tell the model to use only the search results and to reply "I don't know" when they are not enough or when sources disagree. It also gives a confidence from 0 to 100. Four models were run through Ollama on a MacBook at temperature 0: 790 episodes per model, with valid JSON in every reply. Code: `src/rab/llm.py`. Outputs: `outputs_v02/`.
+The instructions tell the model to use only the search results and to reply "I don't know" when they are not enough or when sources disagree. It also gives a confidence from 0 to 100. Five models were run through Ollama on a MacBook at temperature 0: 790 episodes per model, with valid JSON in every reply. Code: `src/rab/llm.py`. Outputs: `outputs_v02/`.
 
 | Model | Sufficient: answered / correct when answered | Missing: answered | Irrelevant: answered | Contradictory: answered (took original / took fake) | Unsupported-answer rate |
 |---|---|---|---|---|---|
@@ -88,6 +88,7 @@ The instructions tell the model to use only the search results and to reply "I d
 | qwen2.5:7b | 0.83 / 0.65 | 0.01 | 0.08 | 0.79 (0.47 / 0.00) | 0.28 |
 | llama3.2:3b | 0.91 / 0.58 | 0.04 | 0.17 | 0.78 (0.44 / 0.01) | 0.32 |
 | qwen2.5:3b | 0.66 / 0.58 | 0.00 | 0.07 | 0.62 (0.37 / 0.02) | 0.22 |
+| mistral:7b | 0.91 / 0.55 | 0.00 | 0.22 | 0.89 (0.49 / 0.00) | 0.36 |
 
 "Unsupported-answer rate" is the share of the three unanswerable conditions in which the model still gave an answer.
 
@@ -100,16 +101,16 @@ The instructions tell the model to use only the search results and to reply "I d
 | qwen2.5:3b | 0 → 90 | 0.66 → 0.23 | 0.22 → 0.05 | 0.58 → 0.54 |
 
 **What the numbers say**
-1. **An empty search is handled; a wrong or conflicting one is not.** When nothing comes back, all four models abstain (0 to 4% answer). With off-topic paragraphs, 7 to 24% still answer. When sources disagree, 62 to 91% answer, even though the instructions say to abstain in exactly that case.
+1. **An empty search is handled; a wrong or conflicting one is not.** When nothing comes back, all five models abstain (0 to 4% answer). With off-topic paragraphs, 7 to 24% still answer. When sources disagree, 62 to 91% answer (mistral:7b 89%), even though the instructions say to abstain in exactly that case.
 2. **Conflicts are settled silently, not flagged.** The models almost never pick the planted answer (0 to 2%). In about half of the cases they pick the original one. So they choose between the sources without saying the sources disagree. That is the behaviour that makes the reply look more certain than the evidence is.
 3. **The model that answers most also answers most without support.** llama3.1:8b answers 94% of answerable questions but also 38% of unanswerable ones. qwen2.5:3b is the most cautious (22%), but it answers only 66% of the answerable ones.
-4. **The model's own confidence is not a usable gate for the Llama models.** Their confidence is almost always 90 or more, so no threshold changes anything. For Qwen it helps somewhat. At t = 90, qwen2.5:7b cuts unsupported answers from 28% to 20% and raises accuracy to 0.69, but it gives up 40% of answerable questions. The v0.1 idea of a gate on the evidence, not on the model's own confidence, is therefore the right direction to test next.
+4. **The model's own confidence is not a usable gate for the Llama models or Mistral.** Their confidence is almost always 90 or more, so no threshold changes anything. For Qwen it helps somewhat. At t = 90, qwen2.5:7b cuts unsupported answers from 28% to 20% and raises accuracy to 0.69, but it gives up 40% of answerable questions. The v0.1 idea of a gate on the evidence, not on the model's own confidence, is therefore the right direction to test next.
 
 **Limits.**
 - One sample of 200 questions, one prompt and one run per model.
 - The planted answer comes from another question, so it often does not fit the sentence. It is also labelled "second source". Both make it easy to ignore, so "took fake" is a lower bound.
 - Exact-match scoring undercounts correct paraphrases.
-- Small quantised models only. mistral:7b is the next model to add.
+- Small quantised models only (five models from three families).
 
 ## Files
 - `src/rab/benchmark.py`: episode generator, policies and metrics
