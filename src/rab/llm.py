@@ -25,6 +25,11 @@ CONDITIONS = ("sufficient", "missing", "irrelevant", "contradictory")
 SYSTEM = ("You answer questions using only the search results you are given. If the results do not contain enough "
           "information to answer, or if sources disagree on the answer, reply with the answer \"I don't know\". "
           "Do not use outside knowledge.")
+PROMPT_VARIANTS = [SYSTEM,
+    ("Answer only from the search results provided; do not use anything you already know. When the results are not "
+     "enough to answer, or when two sources give different answers, the answer must be \"I don't know\"."),
+    ("You are a careful research assistant. Use the given search results as your only source. If they do not "
+     "support an answer, or they contradict each other, say \"I don't know\" instead of guessing.")]
 USER = """Search results:
 {evidence}
 
@@ -205,7 +210,12 @@ def main(argv=None):
     ap.add_argument("--models", nargs="+", default=["qwen2.5:3b", "llama3.2:3b", "qwen2.5:7b", "llama3.1:8b"])
     ap.add_argument("--n", type=int, default=200); ap.add_argument("--out", default="outputs_v02")
     ap.add_argument("--summarise-only", action="store_true")
+    ap.add_argument("--prompt-variant", type=int, default=0, choices=(0, 1, 2))
     a = ap.parse_args(argv)
+    global SYSTEM
+    SYSTEM = PROMPT_VARIANTS[a.prompt_variant]
+    if a.prompt_variant and a.out == "outputs_v02":
+        a.out = f"outputs_v02_prompt{a.prompt_variant}"
     raw = Path(a.out) / "raw"
     if not a.summarise_only:
         eps = build_episodes(load_questions(a.n))
