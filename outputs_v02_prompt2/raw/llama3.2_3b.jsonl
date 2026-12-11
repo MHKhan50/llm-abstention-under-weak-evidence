@@ -1,0 +1,790 @@
+{"model": "llama3.2:3b", "id": "5a79fc8b5542994f819ef114", "condition": "sufficient", "gold": "Karakoram mountain range", "fake": null, "answer": "Karakoram", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79fc8b5542994f819ef114", "condition": "missing", "gold": "Karakoram mountain range", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79fc8b5542994f819ef114", "condition": "irrelevant", "gold": "Karakoram mountain range", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79fc8b5542994f819ef114", "condition": "contradictory", "gold": "Karakoram mountain range", "fake": "August 2011", "answer": "Karakoram", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a89810655429946c8d6e929", "condition": "sufficient", "gold": "37.5", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a89810655429946c8d6e929", "condition": "missing", "gold": "37.5", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a89810655429946c8d6e929", "condition": "irrelevant", "gold": "37.5", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a89810655429946c8d6e929", "condition": "contradictory", "gold": "37.5", "fake": "Volta", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82fe155429919ba4e225a", "condition": "sufficient", "gold": "PPA, Pattugliatore Polivalente d'Altura", "fake": null, "answer": "PPA", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82fe155429919ba4e225a", "condition": "missing", "gold": "PPA, Pattugliatore Polivalente d'Altura", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82fe155429919ba4e225a", "condition": "irrelevant", "gold": "PPA, Pattugliatore Polivalente d'Altura", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82fe155429919ba4e225a", "condition": "contradictory", "gold": "PPA, Pattugliatore Polivalente d'Altura", "fake": "model and yoga teacher", "answer": "Pattugliatore Polivalente d'Altura (Offshore Multipurpose Patrol Ship)", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8cd3d5542991b5579f009", "condition": "sufficient", "gold": "drawing the name out of a hat", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8cd3d5542991b5579f009", "condition": "missing", "gold": "drawing the name out of a hat", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8cd3d5542991b5579f009", "condition": "irrelevant", "gold": "drawing the name out of a hat", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8cd3d5542991b5579f009", "condition": "contradictory", "gold": "drawing the name out of a hat", "fake": "Psych is an American detective comedy-drama", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3891f554299741d48a284", "condition": "sufficient", "gold": "Jacksonville International Airport", "fake": null, "answer": "yes", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3891f554299741d48a284", "condition": "missing", "gold": "Jacksonville International Airport", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3891f554299741d48a284", "condition": "irrelevant", "gold": "Jacksonville International Airport", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3891f554299741d48a284", "condition": "contradictory", "gold": "Jacksonville International Airport", "fake": "McLaren Vale", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae5d008554299546bf82f7d", "condition": "sufficient", "gold": "StubHub Center", "fake": null, "answer": "StubHub Center", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae5d008554299546bf82f7d", "condition": "missing", "gold": "StubHub Center", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae5d008554299546bf82f7d", "condition": "irrelevant", "gold": "StubHub Center", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae5d008554299546bf82f7d", "condition": "contradictory", "gold": "StubHub Center", "fake": "Phineas and Ferb", "answer": "StubHub Center", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a78bd9b554299078472774a", "condition": "sufficient", "gold": "British", "fake": null, "answer": "British", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a78bd9b554299078472774a", "condition": "missing", "gold": "British", "fake": null, "answer": "British", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a78bd9b554299078472774a", "condition": "irrelevant", "gold": "British", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a78bd9b554299078472774a", "condition": "contradictory", "gold": "British", "fake": "5,922", "answer": "British", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72f75554299572ea5476c", "condition": "sufficient", "gold": "Colonization movement or Black Zionism", "fake": null, "answer": "Colonization movement or Black Zionism", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72f75554299572ea5476c", "condition": "missing", "gold": "Colonization movement or Black Zionism", "fake": null, "answer": "Red Black Line", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72f75554299572ea5476c", "condition": "irrelevant", "gold": "Colonization movement or Black Zionism", "fake": null, "answer": "The Black Star Line was also known by the names the Black Star Steamship Company and the Black Star Line Shipping Company.", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72f75554299572ea5476c", "condition": "contradictory", "gold": "Colonization movement or Black Zionism", "fake": "al-Qaeda", "answer": "Universal Negro Improvement Association (UNIA)", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81329655429926c1cdad0c", "condition": "sufficient", "gold": "Black Ravens", "fake": null, "answer": "VAQ-135", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81329655429926c1cdad0c", "condition": "missing", "gold": "Black Ravens", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81329655429926c1cdad0c", "condition": "irrelevant", "gold": "Black Ravens", "fake": null, "answer": "VAQ-136", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81329655429926c1cdad0c", "condition": "contradictory", "gold": "Black Ravens", "fake": "20 assists", "answer": "VAQ-135", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7a8d35542994a481bbdbb", "condition": "sufficient", "gold": "The Bad Hemingway Contest", "fake": null, "answer": "The International Imitation Hemingway Competition", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7a8d35542994a481bbdbb", "condition": "missing", "gold": "The Bad Hemingway Contest", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7a8d35542994a481bbdbb", "condition": "irrelevant", "gold": "The Bad Hemingway Contest", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7a8d35542994a481bbdbb", "condition": "contradictory", "gold": "The Bad Hemingway Contest", "fake": "Kansas", "answer": "The International Imitation Hemingway Competition", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfc8675542993fe9a41e52", "condition": "sufficient", "gold": "McLaren Vale", "fake": null, "answer": "McLaren Vale", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfc8675542993fe9a41e52", "condition": "missing", "gold": "McLaren Vale", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfc8675542993fe9a41e52", "condition": "irrelevant", "gold": "McLaren Vale", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfc8675542993fe9a41e52", "condition": "contradictory", "gold": "McLaren Vale", "fake": "Preston", "answer": "McLaren Vale", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19b2c55429963665198b6", "condition": "sufficient", "gold": "Timanfaya National Park", "fake": null, "answer": "Timanfaya National Park", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19b2c55429963665198b6", "condition": "missing", "gold": "Timanfaya National Park", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19b2c55429963665198b6", "condition": "irrelevant", "gold": "Timanfaya National Park", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19b2c55429963665198b6", "condition": "contradictory", "gold": "Timanfaya National Park", "fake": "Fortean", "answer": "Timanfaya National Park", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc00ff5542993f40c73c41", "condition": "sufficient", "gold": "American Idol\"", "fake": null, "answer": "American Idol", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc00ff5542993f40c73c41", "condition": "missing", "gold": "American Idol\"", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc00ff5542993f40c73c41", "condition": "irrelevant", "gold": "American Idol\"", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc00ff5542993f40c73c41", "condition": "contradictory", "gold": "American Idol\"", "fake": "Phineas and Ferb", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab207f65542993be8fa98b8", "condition": "sufficient", "gold": "Preston", "fake": null, "answer": "Preston", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab207f65542993be8fa98b8", "condition": "missing", "gold": "Preston", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab207f65542993be8fa98b8", "condition": "irrelevant", "gold": "Preston", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab207f65542993be8fa98b8", "condition": "contradictory", "gold": "Preston", "fake": "German service cartridge", "answer": "Preston, Lancashire, UK", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae165aa5542997b2ef7d1d1", "condition": "sufficient", "gold": "extreme metal", "fake": null, "answer": "extreme metal", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae165aa5542997b2ef7d1d1", "condition": "missing", "gold": "extreme metal", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae165aa5542997b2ef7d1d1", "condition": "irrelevant", "gold": "extreme metal", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae165aa5542997b2ef7d1d1", "condition": "contradictory", "gold": "extreme metal", "fake": "The population was 2,615", "answer": "extreme metal", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd27ba5542993062266ba7", "condition": "sufficient", "gold": "banjo player", "fake": null, "answer": "banjo", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd27ba5542993062266ba7", "condition": "missing", "gold": "banjo player", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd27ba5542993062266ba7", "condition": "irrelevant", "gold": "banjo player", "fake": null, "answer": "banjo", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd27ba5542993062266ba7", "condition": "contradictory", "gold": "banjo player", "fake": "Sebastian Lewis Shaw", "answer": "banjo", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb9ad4554299642a094abe", "condition": "sufficient", "gold": "al-Qaeda", "fake": null, "answer": "al-Qaeda", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb9ad4554299642a094abe", "condition": "missing", "gold": "al-Qaeda", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb9ad4554299642a094abe", "condition": "irrelevant", "gold": "al-Qaeda", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb9ad4554299642a094abe", "condition": "contradictory", "gold": "al-Qaeda", "fake": "Ferdinand Magellan", "answer": "al-Qaeda", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4be5c5542995ad6573e3a", "condition": "sufficient", "gold": "Buck Owens", "fake": null, "answer": "The Beatles", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4be5c5542995ad6573e3a", "condition": "missing", "gold": "Buck Owens", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4be5c5542995ad6573e3a", "condition": "irrelevant", "gold": "Buck Owens", "fake": null, "answer": "Johnny Russell", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4be5c5542995ad6573e3a", "condition": "contradictory", "gold": "Buck Owens", "fake": "New South Wales", "answer": "Buck Owens and The Beatles", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adec5055542995534e8c707", "condition": "sufficient", "gold": "Caesars Entertainment Corporation", "fake": null, "answer": "Caesars Entertainment Corporation", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adec5055542995534e8c707", "condition": "missing", "gold": "Caesars Entertainment Corporation", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adec5055542995534e8c707", "condition": "irrelevant", "gold": "Caesars Entertainment Corporation", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adec5055542995534e8c707", "condition": "contradictory", "gold": "Caesars Entertainment Corporation", "fake": "1959", "answer": "Caesars Entertainment Corporation", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae12a4b55429920d52342df", "condition": "sufficient", "gold": "Puli Alam", "fake": null, "answer": "Pul-i-Alam", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae12a4b55429920d52342df", "condition": "missing", "gold": "Puli Alam", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae12a4b55429920d52342df", "condition": "irrelevant", "gold": "Puli Alam", "fake": null, "answer": "Logar", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae12a4b55429920d52342df", "condition": "contradictory", "gold": "Puli Alam", "fake": "New York Giants", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0b0ab55429945ae959423", "condition": "sufficient", "gold": "\"hardest player\" he has played with", "fake": null, "answer": "the hardest player", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0b0ab55429945ae959423", "condition": "missing", "gold": "\"hardest player\" he has played with", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0b0ab55429945ae959423", "condition": "irrelevant", "gold": "\"hardest player\" he has played with", "fake": null, "answer": "left-sided", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0b0ab55429945ae959423", "condition": "contradictory", "gold": "\"hardest player\" he has played with", "fake": "Axl Rose", "answer": "the hardest player", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab736a65542992aa3b8c7db", "condition": "sufficient", "gold": "Virgin", "fake": null, "answer": "Virgin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab736a65542992aa3b8c7db", "condition": "missing", "gold": "Virgin", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab736a65542992aa3b8c7db", "condition": "irrelevant", "gold": "Virgin", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab736a65542992aa3b8c7db", "condition": "contradictory", "gold": "Virgin", "fake": "\"hardest player\" he has played with", "answer": "Virgin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfc8cf554299603e4183ad", "condition": "sufficient", "gold": "Marlon St\u00f6ckinger", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfc8cf554299603e4183ad", "condition": "missing", "gold": "Marlon St\u00f6ckinger", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfc8cf554299603e4183ad", "condition": "irrelevant", "gold": "Marlon St\u00f6ckinger", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfc8cf554299603e4183ad", "condition": "contradictory", "gold": "Marlon St\u00f6ckinger", "fake": "Caligula", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0ee2c5542993d6555eca3", "condition": "sufficient", "gold": "Stephanie Plum", "fake": null, "answer": "Janet Evanovich's Stephanie Plum", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0ee2c5542993d6555eca3", "condition": "missing", "gold": "Stephanie Plum", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0ee2c5542993d6555eca3", "condition": "irrelevant", "gold": "Stephanie Plum", "fake": null, "answer": "Travis McGee was a precursor to the contemporary mystery protagonist in a series by John D. MacDonald, specifically the character of Travis McGee, who has been on multiple best seller lists.", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0ee2c5542993d6555eca3", "condition": "contradictory", "gold": "Stephanie Plum", "fake": "Chaerophyllum", "answer": "Janet Evanovich's Stephanie Plum", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe3c7555429965af743ea5", "condition": "sufficient", "gold": "5,922", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe3c7555429965af743ea5", "condition": "missing", "gold": "5,922", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe3c7555429965af743ea5", "condition": "irrelevant", "gold": "5,922", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe3c7555429965af743ea5", "condition": "contradictory", "gold": "5,922", "fake": "1912", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab3b2fb554299753aec59af", "condition": "sufficient", "gold": "1828", "fake": null, "answer": "1828", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab3b2fb554299753aec59af", "condition": "missing", "gold": "1828", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab3b2fb554299753aec59af", "condition": "irrelevant", "gold": "1828", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab3b2fb554299753aec59af", "condition": "contradictory", "gold": "1828", "fake": "Bardney", "answer": "1828", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a82930655429966c78a6a5e", "condition": "sufficient", "gold": "2010 NCAA Division", "fake": null, "answer": "2010", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a82930655429966c78a6a5e", "condition": "missing", "gold": "2010 NCAA Division", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a82930655429966c78a6a5e", "condition": "irrelevant", "gold": "2010 NCAA Division", "fake": null, "answer": "2008", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a82930655429966c78a6a5e", "condition": "contradictory", "gold": "2010 NCAA Division", "fake": "supervisor of the royal works", "answer": "2010", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a71148b5542994082a3e567", "condition": "sufficient", "gold": "The population was 2,615", "fake": null, "answer": "2,615", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a71148b5542994082a3e567", "condition": "missing", "gold": "The population was 2,615", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a71148b5542994082a3e567", "condition": "irrelevant", "gold": "The population was 2,615", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a71148b5542994082a3e567", "condition": "contradictory", "gold": "The population was 2,615", "fake": "Phineas and Ferb", "answer": "2,615", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac0e064554299012d1db64e", "condition": "sufficient", "gold": "almost 3 million", "fake": null, "answer": "almost 3 million", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac0e064554299012d1db64e", "condition": "missing", "gold": "almost 3 million", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac0e064554299012d1db64e", "condition": "irrelevant", "gold": "almost 3 million", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac0e064554299012d1db64e", "condition": "contradictory", "gold": "almost 3 million", "fake": "Fortean", "answer": "almost 3 million people", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77388e55429966f1a36cb1", "condition": "sufficient", "gold": "Danna Paola", "fake": null, "answer": "Danna Paola", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77388e55429966f1a36cb1", "condition": "missing", "gold": "Danna Paola", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77388e55429966f1a36cb1", "condition": "irrelevant", "gold": "Danna Paola", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77388e55429966f1a36cb1", "condition": "contradictory", "gold": "Danna Paola", "fake": "founded", "answer": "Danna Paola", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79311755429970f5fffe67", "condition": "sufficient", "gold": "1962", "fake": null, "answer": "1962", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79311755429970f5fffe67", "condition": "missing", "gold": "1962", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79311755429970f5fffe67", "condition": "irrelevant", "gold": "1962", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79311755429970f5fffe67", "condition": "contradictory", "gold": "1962", "fake": "Royal Air Force", "answer": "1962", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a866fa855429960ec39b6a5", "condition": "sufficient", "gold": "\"Sleeping Beauty\"", "fake": null, "answer": "Charles Perrault's original fairy tale", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a866fa855429960ec39b6a5", "condition": "missing", "gold": "\"Sleeping Beauty\"", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a866fa855429960ec39b6a5", "condition": "irrelevant", "gold": "\"Sleeping Beauty\"", "fake": null, "answer": "Bluebeard", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a866fa855429960ec39b6a5", "condition": "contradictory", "gold": "\"Sleeping Beauty\"", "fake": "Buck Owens", "answer": "Charles Perrault's original fairy tale", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae33bdc5542992f92d8225e", "condition": "sufficient", "gold": "SpongeBob SquarePants 4-D", "fake": null, "answer": "SpongeBob SquarePants 4-D", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae33bdc5542992f92d8225e", "condition": "missing", "gold": "SpongeBob SquarePants 4-D", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae33bdc5542992f92d8225e", "condition": "irrelevant", "gold": "SpongeBob SquarePants 4-D", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae33bdc5542992f92d8225e", "condition": "contradictory", "gold": "SpongeBob SquarePants 4-D", "fake": "W. D. Richter", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77c8905542995d831812ce", "condition": "sufficient", "gold": "Levi Weeks", "fake": null, "answer": "Levi Weeks", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77c8905542995d831812ce", "condition": "missing", "gold": "Levi Weeks", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77c8905542995d831812ce", "condition": "irrelevant", "gold": "Levi Weeks", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77c8905542995d831812ce", "condition": "contradictory", "gold": "Levi Weeks", "fake": "banjo player", "answer": "Levi Weeks", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4314955429942dd415ecd", "condition": "sufficient", "gold": "4080", "fake": null, "answer": "4080", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4314955429942dd415ecd", "condition": "missing", "gold": "4080", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4314955429942dd415ecd", "condition": "irrelevant", "gold": "4080", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4314955429942dd415ecd", "condition": "contradictory", "gold": "4080", "fake": "the Bears", "answer": "4080", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7199725542994082a3e88f", "condition": "sufficient", "gold": "Texas Highways", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7199725542994082a3e88f", "condition": "missing", "gold": "Texas Highways", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7199725542994082a3e88f", "condition": "irrelevant", "gold": "Texas Highways", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7199725542994082a3e88f", "condition": "contradictory", "gold": "Texas Highways", "fake": "20", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae328f45542991a06ce993c", "condition": "sufficient", "gold": "KBS2", "fake": null, "answer": "KBS2", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae328f45542991a06ce993c", "condition": "missing", "gold": "KBS2", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae328f45542991a06ce993c", "condition": "irrelevant", "gold": "KBS2", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae328f45542991a06ce993c", "condition": "contradictory", "gold": "KBS2", "fake": "cat", "answer": "KBS2", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7766455429952e35ea920", "condition": "sufficient", "gold": "Australian actor and film producer", "fake": null, "answer": "Australia", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7766455429952e35ea920", "condition": "missing", "gold": "Australian actor and film producer", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7766455429952e35ea920", "condition": "irrelevant", "gold": "Australian actor and film producer", "fake": null, "answer": "Australia", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7766455429952e35ea920", "condition": "contradictory", "gold": "Australian actor and film producer", "fake": "Zaire", "answer": "Australian", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc8ab05542994d58a2f642", "condition": "sufficient", "gold": "Louisville", "fake": null, "answer": "Louisville", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc8ab05542994d58a2f642", "condition": "missing", "gold": "Louisville", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc8ab05542994d58a2f642", "condition": "irrelevant", "gold": "Louisville", "fake": null, "answer": "Louisville", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc8ab05542994d58a2f642", "condition": "contradictory", "gold": "Louisville", "fake": "Mollie Elizabeth King", "answer": "Louisville", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab72a035542993667793f5c", "condition": "sufficient", "gold": "United States Navy", "fake": null, "answer": "United States Navy", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab72a035542993667793f5c", "condition": "missing", "gold": "United States Navy", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab72a035542993667793f5c", "condition": "irrelevant", "gold": "United States Navy", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab72a035542993667793f5c", "condition": "contradictory", "gold": "United States Navy", "fake": "banjo player", "answer": "United States Navy", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc0e395542996e685252c1", "condition": "sufficient", "gold": "Kolkata", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc0e395542996e685252c1", "condition": "missing", "gold": "Kolkata", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc0e395542996e685252c1", "condition": "irrelevant", "gold": "Kolkata", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adc0e395542996e685252c1", "condition": "contradictory", "gold": "Kolkata", "fake": "Levi Weeks", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88d6df554299206df2b377", "condition": "sufficient", "gold": "The Lorax", "fake": null, "answer": "The Lorax (film)", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88d6df554299206df2b377", "condition": "missing", "gold": "The Lorax", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88d6df554299206df2b377", "condition": "irrelevant", "gold": "The Lorax", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88d6df554299206df2b377", "condition": "contradictory", "gold": "The Lorax", "fake": "The Ladder", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a806cdf5542996402f6a508", "condition": "sufficient", "gold": "University of Vienna", "fake": null, "answer": "University of Vienna", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a806cdf5542996402f6a508", "condition": "missing", "gold": "University of Vienna", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a806cdf5542996402f6a508", "condition": "irrelevant", "gold": "University of Vienna", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a806cdf5542996402f6a508", "condition": "contradictory", "gold": "University of Vienna", "fake": "\"hardest player\" he has played with", "answer": "University of Vienna", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f38fa55429924144829f5", "condition": "sufficient", "gold": "Javan leopard", "fake": null, "answer": "Javan leopard", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f38fa55429924144829f5", "condition": "missing", "gold": "Javan leopard", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f38fa55429924144829f5", "condition": "irrelevant", "gold": "Javan leopard", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f38fa55429924144829f5", "condition": "contradictory", "gold": "Javan leopard", "fake": "poet and novelist", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a83972f5542996488c2e46d", "condition": "sufficient", "gold": "William Shakespeare", "fake": null, "answer": "William Shakespeare", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a83972f5542996488c2e46d", "condition": "missing", "gold": "William Shakespeare", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a83972f5542996488c2e46d", "condition": "irrelevant", "gold": "William Shakespeare", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a83972f5542996488c2e46d", "condition": "contradictory", "gold": "William Shakespeare", "fake": "Texas Highways", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8b4d5e5542995d1e6f135c", "condition": "sufficient", "gold": "Illinois 's 15 congressional district", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8b4d5e5542995d1e6f135c", "condition": "missing", "gold": "Illinois 's 15 congressional district", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8b4d5e5542995d1e6f135c", "condition": "irrelevant", "gold": "Illinois 's 15 congressional district", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8b4d5e5542995d1e6f135c", "condition": "contradictory", "gold": "Illinois 's 15 congressional district", "fake": "Mike Pence", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8bbb8c5542995d1e6f142e", "condition": "sufficient", "gold": "Pakistan", "fake": null, "answer": "Pakistan", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8bbb8c5542995d1e6f142e", "condition": "missing", "gold": "Pakistan", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8bbb8c5542995d1e6f142e", "condition": "irrelevant", "gold": "Pakistan", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8bbb8c5542995d1e6f142e", "condition": "contradictory", "gold": "Pakistan", "fake": "Shari Shattuck", "answer": "Pakistan", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae27b535542996483e649b6", "condition": "sufficient", "gold": "Axl Rose", "fake": null, "answer": "Axl Rose", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae27b535542996483e649b6", "condition": "missing", "gold": "Axl Rose", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae27b535542996483e649b6", "condition": "irrelevant", "gold": "Axl Rose", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae27b535542996483e649b6", "condition": "contradictory", "gold": "Axl Rose", "fake": "Louisville", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8d9e0f554299441c6ba015", "condition": "sufficient", "gold": "Vaisakhi List", "fake": null, "answer": "Sunil Grover", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8d9e0f554299441c6ba015", "condition": "missing", "gold": "Vaisakhi List", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8d9e0f554299441c6ba015", "condition": "irrelevant", "gold": "Vaisakhi List", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8d9e0f554299441c6ba015", "condition": "contradictory", "gold": "Vaisakhi List", "fake": "Louisville", "answer": "Vaisakhi List", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adf8fe55542993344016d0f", "condition": "sufficient", "gold": "Bedknobs and Broomsticks", "fake": null, "answer": "Bedknobs and Broomsticks", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adf8fe55542993344016d0f", "condition": "missing", "gold": "Bedknobs and Broomsticks", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adf8fe55542993344016d0f", "condition": "irrelevant", "gold": "Bedknobs and Broomsticks", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adf8fe55542993344016d0f", "condition": "contradictory", "gold": "Bedknobs and Broomsticks", "fake": "drawing the name out of a hat", "answer": "Bedknobs and Broomsticks", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab90a2055429916710eb0ea", "condition": "sufficient", "gold": "Philadelphia", "fake": null, "answer": "Philadelphia", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab90a2055429916710eb0ea", "condition": "missing", "gold": "Philadelphia", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab90a2055429916710eb0ea", "condition": "irrelevant", "gold": "Philadelphia", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab90a2055429916710eb0ea", "condition": "contradictory", "gold": "Philadelphia", "fake": "Jaffrey", "answer": "Philadelphia", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2ae4155429921a00ab030", "condition": "sufficient", "gold": "Jane Goward", "fake": null, "answer": "Pru Goward", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2ae4155429921a00ab030", "condition": "missing", "gold": "Jane Goward", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2ae4155429921a00ab030", "condition": "irrelevant", "gold": "Jane Goward", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2ae4155429921a00ab030", "condition": "contradictory", "gold": "Jane Goward", "fake": "Australian actor and film producer", "answer": "Pru Goward", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a76fe7b5542994aec3b71b2", "condition": "sufficient", "gold": "The Institute for Advanced Study", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a76fe7b5542994aec3b71b2", "condition": "missing", "gold": "The Institute for Advanced Study", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a76fe7b5542994aec3b71b2", "condition": "irrelevant", "gold": "The Institute for Advanced Study", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a76fe7b5542994aec3b71b2", "condition": "contradictory", "gold": "The Institute for Advanced Study", "fake": "Mollie Elizabeth King", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade66dd55429975fa854ebe", "condition": "sufficient", "gold": "Prussia", "fake": null, "answer": "Prussia", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade66dd55429975fa854ebe", "condition": "missing", "gold": "Prussia", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade66dd55429975fa854ebe", "condition": "irrelevant", "gold": "Prussia", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade66dd55429975fa854ebe", "condition": "contradictory", "gold": "Prussia", "fake": "SpongeBob SquarePants 4-D", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8aed1755429950cd6afbf1", "condition": "sufficient", "gold": "no", "fake": null, "answer": "No", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8aed1755429950cd6afbf1", "condition": "missing", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8aed1755429950cd6afbf1", "condition": "irrelevant", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77857155429949eeb29ebf", "condition": "sufficient", "gold": "U2 360\u00b0 Tour", "fake": null, "answer": "U2 360\u00b0 Tour", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77857155429949eeb29ebf", "condition": "missing", "gold": "U2 360\u00b0 Tour", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77857155429949eeb29ebf", "condition": "irrelevant", "gold": "U2 360\u00b0 Tour", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77857155429949eeb29ebf", "condition": "contradictory", "gold": "U2 360\u00b0 Tour", "fake": "Margaret Landon", "answer": "U2 360\u00b0 Tour", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0a5d5542993f40c73c64", "condition": "sufficient", "gold": "no", "fake": null, "answer": "No", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0a5d5542993f40c73c64", "condition": "missing", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0a5d5542993f40c73c64", "condition": "irrelevant", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abaa954554299232ef4a362", "condition": "sufficient", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abaa954554299232ef4a362", "condition": "missing", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abaa954554299232ef4a362", "condition": "irrelevant", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a871e265542991e771816d1", "condition": "sufficient", "gold": "Jack Kilby", "fake": null, "answer": "Jack Kilby", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a871e265542991e771816d1", "condition": "missing", "gold": "Jack Kilby", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a871e265542991e771816d1", "condition": "irrelevant", "gold": "Jack Kilby", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a871e265542991e771816d1", "condition": "contradictory", "gold": "Jack Kilby", "fake": "The Ladder", "answer": "Jack Kilby", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8671e95542994775f60763", "condition": "sufficient", "gold": "Marvel Comics", "fake": null, "answer": "Marvel Comics", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8671e95542994775f60763", "condition": "missing", "gold": "Marvel Comics", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8671e95542994775f60763", "condition": "irrelevant", "gold": "Marvel Comics", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8671e95542994775f60763", "condition": "contradictory", "gold": "Marvel Comics", "fake": "2010 NCAA Division", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4ec2755429942dd415fa6", "condition": "sufficient", "gold": "CIT Group Inc.", "fake": null, "answer": "CIT Group", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4ec2755429942dd415fa6", "condition": "missing", "gold": "CIT Group Inc.", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4ec2755429942dd415fa6", "condition": "irrelevant", "gold": "CIT Group Inc.", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4ec2755429942dd415fa6", "condition": "contradictory", "gold": "CIT Group Inc.", "fake": "banjo player", "answer": "CIT Group", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b55bc55429927d897bf98", "condition": "sufficient", "gold": "20 assists", "fake": null, "answer": "20", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b55bc55429927d897bf98", "condition": "missing", "gold": "20 assists", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b55bc55429927d897bf98", "condition": "irrelevant", "gold": "20 assists", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b55bc55429927d897bf98", "condition": "contradictory", "gold": "20 assists", "fake": "Prussia", "answer": "20", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae685fd5542996d980e7bda", "condition": "sufficient", "gold": "India Today", "fake": null, "answer": "India Today", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae685fd5542996d980e7bda", "condition": "missing", "gold": "India Today", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae685fd5542996d980e7bda", "condition": "irrelevant", "gold": "India Today", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae685fd5542996d980e7bda", "condition": "contradictory", "gold": "India Today", "fake": "almost 3 million", "answer": "India Today", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac322c95542995ef918c117", "condition": "sufficient", "gold": "The General", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac322c95542995ef918c117", "condition": "missing", "gold": "The General", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac322c95542995ef918c117", "condition": "irrelevant", "gold": "The General", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac322c95542995ef918c117", "condition": "contradictory", "gold": "The General", "fake": "2010 NCAA Division", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add5ac95542992200553ace", "condition": "sufficient", "gold": "Peter O'Toole", "fake": null, "answer": "Peter O'Toole", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add5ac95542992200553ace", "condition": "missing", "gold": "Peter O'Toole", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add5ac95542992200553ace", "condition": "irrelevant", "gold": "Peter O'Toole", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add5ac95542992200553ace", "condition": "contradictory", "gold": "Peter O'Toole", "fake": "model and yoga teacher", "answer": "Peter O'Toole", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fb95542997545bbbe39", "condition": "sufficient", "gold": "2844 km", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fb95542997545bbbe39", "condition": "missing", "gold": "2844 km", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fb95542997545bbbe39", "condition": "irrelevant", "gold": "2844 km", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fb95542997545bbbe39", "condition": "contradictory", "gold": "2844 km", "fake": "Rudolf Abel", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd7d0c55429924427fd010", "condition": "sufficient", "gold": "Musicology", "fake": null, "answer": "musicology", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd7d0c55429924427fd010", "condition": "missing", "gold": "Musicology", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd7d0c55429924427fd010", "condition": "irrelevant", "gold": "Musicology", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd7d0c55429924427fd010", "condition": "contradictory", "gold": "Musicology", "fake": "Prussia", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a887bc0554299206df2b2b6", "condition": "sufficient", "gold": "230", "fake": null, "answer": "more than 230", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a887bc0554299206df2b2b6", "condition": "missing", "gold": "230", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a887bc0554299206df2b2b6", "condition": "irrelevant", "gold": "230", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a887bc0554299206df2b2b6", "condition": "contradictory", "gold": "230", "fake": "Louisville", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72c9e85542991f9a20c595", "condition": "sufficient", "gold": "writers", "fake": null, "answer": "poet", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72c9e85542991f9a20c595", "condition": "missing", "gold": "writers", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72c9e85542991f9a20c595", "condition": "irrelevant", "gold": "writers", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72c9e85542991f9a20c595", "condition": "contradictory", "gold": "writers", "fake": "supervisor of the royal works", "answer": "poet", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae50c345542993aec5ec11f", "condition": "sufficient", "gold": "Bambi: Eine Lebensgeschichte aus dem Walde", "fake": null, "answer": "Bambi: Eine Lebensgeschichte aus dem Walde", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae50c345542993aec5ec11f", "condition": "missing", "gold": "Bambi: Eine Lebensgeschichte aus dem Walde", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae50c345542993aec5ec11f", "condition": "irrelevant", "gold": "Bambi: Eine Lebensgeschichte aus dem Walde", "fake": null, "answer": "Bambi, A Life in the Woods", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae50c345542993aec5ec11f", "condition": "contradictory", "gold": "Bambi: Eine Lebensgeschichte aus dem Walde", "fake": "W. D. Richter", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5addda1b5542992200553b55", "condition": "sufficient", "gold": "Polish", "fake": null, "answer": "Polish", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5addda1b5542992200553b55", "condition": "missing", "gold": "Polish", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5addda1b5542992200553b55", "condition": "irrelevant", "gold": "Polish", "fake": null, "answer": "Polish", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5addda1b5542992200553b55", "condition": "contradictory", "gold": "Polish", "fake": "Pharrell Lanscilo Williams", "answer": "Polish", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8ce584554299585d9e375c", "condition": "sufficient", "gold": "Jaffrey", "fake": null, "answer": "Jaffrey", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8ce584554299585d9e375c", "condition": "missing", "gold": "Jaffrey", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8ce584554299585d9e375c", "condition": "irrelevant", "gold": "Jaffrey", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8ce584554299585d9e375c", "condition": "contradictory", "gold": "Jaffrey", "fake": "Two of his novels, \"The Prince of Tides\" and \"The Great Santini\", were made into Oscar-nominated films.", "answer": "Jaffrey", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c72545542995e66a475f3", "condition": "sufficient", "gold": "Grave Digger", "fake": null, "answer": "Grave Digger", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c72545542995e66a475f3", "condition": "missing", "gold": "Grave Digger", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c72545542995e66a475f3", "condition": "irrelevant", "gold": "Grave Digger", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c72545542995e66a475f3", "condition": "contradictory", "gold": "Grave Digger", "fake": "KBS2", "answer": "Grave Digger", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab529965542990594ba9d1e", "condition": "sufficient", "gold": "The Atlantic Club Casino Hotel", "fake": null, "answer": "Trump Plaza Hotel and Casino", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab529965542990594ba9d1e", "condition": "missing", "gold": "The Atlantic Club Casino Hotel", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab529965542990594ba9d1e", "condition": "irrelevant", "gold": "The Atlantic Club Casino Hotel", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab529965542990594ba9d1e", "condition": "contradictory", "gold": "The Atlantic Club Casino Hotel", "fake": "Polish", "answer": "Trump Plaza Hotel and Casino", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab23d8a55429970612095c9", "condition": "sufficient", "gold": "Hollywood, Florida", "fake": null, "answer": "Hollywood", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab23d8a55429970612095c9", "condition": "missing", "gold": "Hollywood, Florida", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab23d8a55429970612095c9", "condition": "irrelevant", "gold": "Hollywood, Florida", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab23d8a55429970612095c9", "condition": "contradictory", "gold": "Hollywood, Florida", "fake": "River Shiel", "answer": "Hollywood", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a778a8e5542992a6e59deca", "condition": "sufficient", "gold": "William Fichtner", "fake": null, "answer": "William Fichtner", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a778a8e5542992a6e59deca", "condition": "missing", "gold": "William Fichtner", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a778a8e5542992a6e59deca", "condition": "irrelevant", "gold": "William Fichtner", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a778a8e5542992a6e59deca", "condition": "contradictory", "gold": "William Fichtner", "fake": "University of Texas at Austin", "answer": "William Fichtner", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f51185542992414482a3d", "condition": "sufficient", "gold": "20", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f51185542992414482a3d", "condition": "missing", "gold": "20", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f51185542992414482a3d", "condition": "irrelevant", "gold": "20", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f51185542992414482a3d", "condition": "contradictory", "gold": "20", "fake": "Stephen James Ireland", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe34095542993f32c2a088", "condition": "sufficient", "gold": "1874 until 1994", "fake": null, "answer": "1874-1994", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe34095542993f32c2a088", "condition": "missing", "gold": "1874 until 1994", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe34095542993f32c2a088", "condition": "irrelevant", "gold": "1874 until 1994", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abe34095542993f32c2a088", "condition": "contradictory", "gold": "1874 until 1994", "fake": "University of Texas at Austin", "answer": "1874-1994", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abbe40555429931dba145cd", "condition": "sufficient", "gold": "Shihad", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abbe40555429931dba145cd", "condition": "missing", "gold": "Shihad", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abbe40555429931dba145cd", "condition": "irrelevant", "gold": "Shihad", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abbe40555429931dba145cd", "condition": "contradictory", "gold": "Shihad", "fake": "Captain John Underhill", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7fbbb5542990e739ec7b0", "condition": "sufficient", "gold": "Bazhong () is a prefecture-level city", "fake": null, "answer": "Bazhong", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7fbbb5542990e739ec7b0", "condition": "missing", "gold": "Bazhong () is a prefecture-level city", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7fbbb5542990e739ec7b0", "condition": "irrelevant", "gold": "Bazhong () is a prefecture-level city", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7fbbb5542990e739ec7b0", "condition": "contradictory", "gold": "Bazhong () is a prefecture-level city", "fake": "University of Vienna", "answer": "Bazhong", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae614215542992663a4f254", "condition": "sufficient", "gold": "Tia Carrere", "fake": null, "answer": "Tia Carrere", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae614215542992663a4f254", "condition": "missing", "gold": "Tia Carrere", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae614215542992663a4f254", "condition": "irrelevant", "gold": "Tia Carrere", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae614215542992663a4f254", "condition": "contradictory", "gold": "Tia Carrere", "fake": "wooden Indian", "answer": "Tia Carrere", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79cd665542994bb94570bf", "condition": "sufficient", "gold": "Teruhiko", "fake": null, "answer": "Mike Shinoda", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79cd665542994bb94570bf", "condition": "missing", "gold": "Teruhiko", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79cd665542994bb94570bf", "condition": "irrelevant", "gold": "Teruhiko", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a79cd665542994bb94570bf", "condition": "contradictory", "gold": "Teruhiko", "fake": "Lili Chookasian", "answer": "Teru", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28a87554299449642c8ec", "condition": "sufficient", "gold": "Pulitzer Prize", "fake": null, "answer": "the 2011 Pulitzer Prize in General Nonfiction", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28a87554299449642c8ec", "condition": "missing", "gold": "Pulitzer Prize", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28a87554299449642c8ec", "condition": "irrelevant", "gold": "Pulitzer Prize", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28a87554299449642c8ec", "condition": "contradictory", "gold": "Pulitzer Prize", "fake": "Peter O'Toole", "answer": "the 2011 Pulitzer Prize in General Nonfiction", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab85c8d55429934fafe6d84", "condition": "sufficient", "gold": "Austria Wien", "fake": null, "answer": "FK Austria Wien", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab85c8d55429934fafe6d84", "condition": "missing", "gold": "Austria Wien", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab85c8d55429934fafe6d84", "condition": "irrelevant", "gold": "Austria Wien", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab85c8d55429934fafe6d84", "condition": "contradictory", "gold": "Austria Wien", "fake": "Jane Goward", "answer": "Austria Wien", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae254565542992decbdccbb", "condition": "sufficient", "gold": "1959", "fake": null, "answer": "1959", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae254565542992decbdccbb", "condition": "missing", "gold": "1959", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae254565542992decbdccbb", "condition": "irrelevant", "gold": "1959", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae254565542992decbdccbb", "condition": "contradictory", "gold": "1959", "fake": "Saturdays at 11:30 am ET", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfbca255429942ec259b2c", "condition": "sufficient", "gold": "early 1970s", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfbca255429942ec259b2c", "condition": "missing", "gold": "early 1970s", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfbca255429942ec259b2c", "condition": "irrelevant", "gold": "early 1970s", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfbca255429942ec259b2c", "condition": "contradictory", "gold": "early 1970s", "fake": "Colonization movement or Black Zionism", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae60ea9554299546bf8304e", "condition": "sufficient", "gold": "August 2011", "fake": null, "answer": "August", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae60ea9554299546bf8304e", "condition": "missing", "gold": "August 2011", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae60ea9554299546bf8304e", "condition": "irrelevant", "gold": "August 2011", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae60ea9554299546bf8304e", "condition": "contradictory", "gold": "August 2011", "fake": "Bambi: Eine Lebensgeschichte aus dem Walde", "answer": "August", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfa9745542997ec76fd426", "condition": "sufficient", "gold": "\"The Big Bang Theory\"", "fake": null, "answer": "The Big Bang Theory", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfa9745542997ec76fd426", "condition": "missing", "gold": "\"The Big Bang Theory\"", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfa9745542997ec76fd426", "condition": "irrelevant", "gold": "\"The Big Bang Theory\"", "fake": null, "answer": "Macross Zero", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abfa9745542997ec76fd426", "condition": "contradictory", "gold": "\"The Big Bang Theory\"", "fake": "South Korea", "answer": "The Big Bang Theory", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae67def5542991bbc9760f3", "condition": "sufficient", "gold": "Dubai International Airport", "fake": null, "answer": "Dubai International Airport", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae67def5542991bbc9760f3", "condition": "missing", "gold": "Dubai International Airport", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae67def5542991bbc9760f3", "condition": "irrelevant", "gold": "Dubai International Airport", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae67def5542991bbc9760f3", "condition": "contradictory", "gold": "Dubai International Airport", "fake": "Bill Paxton", "answer": "Dubai International Airport", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab73b2e5542993667793f9b", "condition": "sufficient", "gold": "1963", "fake": null, "answer": "1963", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab73b2e5542993667793f9b", "condition": "missing", "gold": "1963", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab73b2e5542993667793f9b", "condition": "irrelevant", "gold": "1963", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab73b2e5542993667793f9b", "condition": "contradictory", "gold": "1963", "fake": "2010 NCAA Division", "answer": "1963", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f47a55542997ba9cb3219", "condition": "sufficient", "gold": "Spam", "fake": null, "answer": "SPAM", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f47a55542997ba9cb3219", "condition": "missing", "gold": "Spam", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f47a55542997ba9cb3219", "condition": "irrelevant", "gold": "Spam", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f47a55542997ba9cb3219", "condition": "contradictory", "gold": "Spam", "fake": "Philadelphia", "answer": "Spam", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab98d70554299753720f82f", "condition": "sufficient", "gold": "founded", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab98d70554299753720f82f", "condition": "missing", "gold": "founded", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab98d70554299753720f82f", "condition": "irrelevant", "gold": "founded", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab98d70554299753720f82f", "condition": "contradictory", "gold": "founded", "fake": "Two of his novels, \"The Prince of Tides\" and \"The Great Santini\", were made into Oscar-nominated films.", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463545542990548d0b2a3", "condition": "sufficient", "gold": "supervisor of the royal works", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463545542990548d0b2a3", "condition": "missing", "gold": "supervisor of the royal works", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463545542990548d0b2a3", "condition": "irrelevant", "gold": "supervisor of the royal works", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463545542990548d0b2a3", "condition": "contradictory", "gold": "supervisor of the royal works", "fake": "U.S. Army", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4d1a355429913cc204513", "condition": "sufficient", "gold": "T. J. Lavin", "fake": null, "answer": "T. J. Lavin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4d1a355429913cc204513", "condition": "missing", "gold": "T. J. Lavin", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4d1a355429913cc204513", "condition": "irrelevant", "gold": "T. J. Lavin", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4d1a355429913cc204513", "condition": "contradictory", "gold": "T. J. Lavin", "fake": "Ian Fleming", "answer": "T. J. Lavin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab1ec725542993be8fa9883", "condition": "sufficient", "gold": "Stoloff", "fake": null, "answer": "Ulli Lommel", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab1ec725542993be8fa9883", "condition": "missing", "gold": "Stoloff", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab1ec725542993be8fa9883", "condition": "irrelevant", "gold": "Stoloff", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab1ec725542993be8fa9883", "condition": "contradictory", "gold": "Stoloff", "fake": "journal", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abccda855429965836004a4", "condition": "sufficient", "gold": "Saturdays at 11:30 am ET", "fake": null, "answer": "Saturdays at 11:30 am ET", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abccda855429965836004a4", "condition": "missing", "gold": "Saturdays at 11:30 am ET", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abccda855429965836004a4", "condition": "irrelevant", "gold": "Saturdays at 11:30 am ET", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abccda855429965836004a4", "condition": "contradictory", "gold": "Saturdays at 11:30 am ET", "fake": "U.S. Army", "answer": "Saturdays at 11:30 am ET", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab67bd355429954757d32f2", "condition": "sufficient", "gold": "New York Giants", "fake": null, "answer": "New York Giants", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab67bd355429954757d32f2", "condition": "missing", "gold": "New York Giants", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab67bd355429954757d32f2", "condition": "irrelevant", "gold": "New York Giants", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab67bd355429954757d32f2", "condition": "contradictory", "gold": "New York Giants", "fake": "Lili Chookasian", "answer": "New York Giants", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8f53355429916710eb0d1", "condition": "sufficient", "gold": "Bill Paxton", "fake": null, "answer": "Bill Paxton", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8f53355429916710eb0d1", "condition": "missing", "gold": "Bill Paxton", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8f53355429916710eb0d1", "condition": "irrelevant", "gold": "Bill Paxton", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8f53355429916710eb0d1", "condition": "contradictory", "gold": "Bill Paxton", "fake": "Katherine Harris", "answer": "Bill Paxton", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9379a554299753720f79d", "condition": "sufficient", "gold": "The University of New South Wales", "fake": null, "answer": "Purbanchal University", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9379a554299753720f79d", "condition": "missing", "gold": "The University of New South Wales", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9379a554299753720f79d", "condition": "irrelevant", "gold": "The University of New South Wales", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9379a554299753720f79d", "condition": "contradictory", "gold": "The University of New South Wales", "fake": "poet and novelist", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72df8d5542992359bc31b4", "condition": "sufficient", "gold": "Sebastian Lewis Shaw", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72df8d5542992359bc31b4", "condition": "missing", "gold": "Sebastian Lewis Shaw", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72df8d5542992359bc31b4", "condition": "irrelevant", "gold": "Sebastian Lewis Shaw", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a72df8d5542992359bc31b4", "condition": "contradictory", "gold": "Sebastian Lewis Shaw", "fake": "Syracuse", "answer": "Sebastian Shaw", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd648155429933744ab7ac", "condition": "sufficient", "gold": "Robert L. Stone", "fake": null, "answer": "Robert L. Stone", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd648155429933744ab7ac", "condition": "missing", "gold": "Robert L. Stone", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd648155429933744ab7ac", "condition": "irrelevant", "gold": "Robert L. Stone", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abd648155429933744ab7ac", "condition": "contradictory", "gold": "Robert L. Stone", "fake": "SpongeBob SquarePants 4-D", "answer": "Robert L. Stone", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81537355429926c1cdad20", "condition": "sufficient", "gold": "Eastern Conference champion Orlando Magic against the Western Conference champion Houston Rockets.", "fake": null, "answer": "Houston Rockets", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81537355429926c1cdad20", "condition": "missing", "gold": "Eastern Conference champion Orlando Magic against the Western Conference champion Houston Rockets.", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81537355429926c1cdad20", "condition": "irrelevant", "gold": "Eastern Conference champion Orlando Magic against the Western Conference champion Houston Rockets.", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81537355429926c1cdad20", "condition": "contradictory", "gold": "Eastern Conference champion Orlando Magic against the Western Conference champion Houston Rockets.", "fake": "Philosophy professor", "answer": "Eastern Conference champion Orlando Magic against the Western Conference champion Houston Rockets", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae09d6155429945ae9593d4", "condition": "sufficient", "gold": "comedy-drama", "fake": null, "answer": "dark comedy-drama", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae09d6155429945ae9593d4", "condition": "missing", "gold": "comedy-drama", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae09d6155429945ae9593d4", "condition": "irrelevant", "gold": "comedy-drama", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae09d6155429945ae9593d4", "condition": "contradictory", "gold": "comedy-drama", "fake": "Mollie Elizabeth King", "answer": "dark comedy-drama", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a6ec05542990783324f49", "condition": "sufficient", "gold": "journal", "fake": null, "answer": "Literary criticism and reviews", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a6ec05542990783324f49", "condition": "missing", "gold": "journal", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a6ec05542990783324f49", "condition": "irrelevant", "gold": "journal", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a6ec05542990783324f49", "condition": "contradictory", "gold": "journal", "fake": "John John Florence", "answer": "Literary magazines and journals", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae352285542994393b9e685", "condition": "sufficient", "gold": "1967", "fake": null, "answer": "1967", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae352285542994393b9e685", "condition": "missing", "gold": "1967", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae352285542994393b9e685", "condition": "irrelevant", "gold": "1967", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae352285542994393b9e685", "condition": "contradictory", "gold": "1967", "fake": "86,112", "answer": "1967", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a74adb455429916b01641c6", "condition": "sufficient", "gold": "The Ladder", "fake": null, "answer": "The Ladder", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a74adb455429916b01641c6", "condition": "missing", "gold": "The Ladder", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a74adb455429916b01641c6", "condition": "irrelevant", "gold": "The Ladder", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a74adb455429916b01641c6", "condition": "contradictory", "gold": "The Ladder", "fake": "StubHub Center", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add64065542995b365fab25", "condition": "sufficient", "gold": "poet and novelist", "fake": null, "answer": "Both are poets", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add64065542995b365fab25", "condition": "missing", "gold": "poet and novelist", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add64065542995b365fab25", "condition": "irrelevant", "gold": "poet and novelist", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add64065542995b365fab25", "condition": "contradictory", "gold": "poet and novelist", "fake": "Caligula", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab97a315542996be2020517", "condition": "sufficient", "gold": "Philip Quast", "fake": null, "answer": "Philip Quast", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab97a315542996be2020517", "condition": "missing", "gold": "Philip Quast", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab97a315542996be2020517", "condition": "irrelevant", "gold": "Philip Quast", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab97a315542996be2020517", "condition": "contradictory", "gold": "Philip Quast", "fake": "Nebo Zovyot", "answer": "Philip Quast", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7473f5542991bbc9761d2", "condition": "sufficient", "gold": "44,300", "fake": null, "answer": "44,300", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7473f5542991bbc9761d2", "condition": "missing", "gold": "44,300", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7473f5542991bbc9761d2", "condition": "irrelevant", "gold": "44,300", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7473f5542991bbc9761d2", "condition": "contradictory", "gold": "44,300", "fake": "Colonization movement or Black Zionism", "answer": "44,300", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac538025542996feb3fea41", "condition": "sufficient", "gold": "Joey Wong Cho-Yee", "fake": null, "answer": "Joey Wong", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac538025542996feb3fea41", "condition": "missing", "gold": "Joey Wong Cho-Yee", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac538025542996feb3fea41", "condition": "irrelevant", "gold": "Joey Wong Cho-Yee", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac538025542996feb3fea41", "condition": "contradictory", "gold": "Joey Wong Cho-Yee", "fake": "1874 until 1994", "answer": "Joey Wong", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade18df5542990dbb2f7f53", "condition": "sufficient", "gold": "CTV", "fake": null, "answer": "CTV", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade18df5542990dbb2f7f53", "condition": "missing", "gold": "CTV", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade18df5542990dbb2f7f53", "condition": "irrelevant", "gold": "CTV", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade18df5542990dbb2f7f53", "condition": "contradictory", "gold": "CTV", "fake": "Australian", "answer": "CTV", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19ff35542991316484b61", "condition": "sufficient", "gold": "Phineas and Ferb", "fake": null, "answer": "Phineas and Ferb", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19ff35542991316484b61", "condition": "missing", "gold": "Phineas and Ferb", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19ff35542991316484b61", "condition": "irrelevant", "gold": "Phineas and Ferb", "fake": null, "answer": "The Graveyard Book", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac19ff35542991316484b61", "condition": "contradictory", "gold": "Phineas and Ferb", "fake": "Wicked Twister", "answer": "Phineas and Ferb", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2a1f35542997061209677", "condition": "sufficient", "gold": "Anthony Lynn", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2a1f35542997061209677", "condition": "missing", "gold": "Anthony Lynn", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2a1f35542997061209677", "condition": "irrelevant", "gold": "Anthony Lynn", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2a1f35542997061209677", "condition": "contradictory", "gold": "Anthony Lynn", "fake": "banjo player", "answer": "Anthony Lynn", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cedf554299488d4d9a34", "condition": "sufficient", "gold": "86 ft", "fake": null, "answer": "86", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cedf554299488d4d9a34", "condition": "missing", "gold": "86 ft", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cedf554299488d4d9a34", "condition": "irrelevant", "gold": "86 ft", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cedf554299488d4d9a34", "condition": "contradictory", "gold": "86 ft", "fake": "Pac-12 Conference", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b68a75542997c3ec97153", "condition": "sufficient", "gold": "nine vertical feet", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b68a75542997c3ec97153", "condition": "missing", "gold": "nine vertical feet", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b68a75542997c3ec97153", "condition": "irrelevant", "gold": "nine vertical feet", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b68a75542997c3ec97153", "condition": "contradictory", "gold": "nine vertical feet", "fake": "American musical duo The Books", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6a2be554299710c8d1f08", "condition": "sufficient", "gold": "Nebo Zovyot", "fake": null, "answer": "Nebo Zovyot", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6a2be554299710c8d1f08", "condition": "missing", "gold": "Nebo Zovyot", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6a2be554299710c8d1f08", "condition": "irrelevant", "gold": "Nebo Zovyot", "fake": null, "answer": "I Was a Satellite of the Sun", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6a2be554299710c8d1f08", "condition": "contradictory", "gold": "Nebo Zovyot", "fake": "Caligula", "answer": "Nebo Zovyot", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72fd95542991e8301cbb4", "condition": "sufficient", "gold": "1903", "fake": null, "answer": "1903", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72fd95542991e8301cbb4", "condition": "missing", "gold": "1903", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72fd95542991e8301cbb4", "condition": "irrelevant", "gold": "1903", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae72fd95542991e8301cbb4", "condition": "contradictory", "gold": "1903", "fake": "Nebo Zovyot", "answer": "1903", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81b7205542990a1d231e79", "condition": "sufficient", "gold": "from 1825 to 1854", "fake": null, "answer": "He ruled from 1825 to 1854.", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81b7205542990a1d231e79", "condition": "missing", "gold": "from 1825 to 1854", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81b7205542990a1d231e79", "condition": "irrelevant", "gold": "from 1825 to 1854", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a81b7205542990a1d231e79", "condition": "contradictory", "gold": "from 1825 to 1854", "fake": "Louisville", "answer": "He ruled from 1825 to 1854", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae52bc75542992663a4f12d", "condition": "sufficient", "gold": "South Korea", "fake": null, "answer": "Tokyo, Japan", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae52bc75542992663a4f12d", "condition": "missing", "gold": "South Korea", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae52bc75542992663a4f12d", "condition": "irrelevant", "gold": "South Korea", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae52bc75542992663a4f12d", "condition": "contradictory", "gold": "South Korea", "fake": "W. D. Richter", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae73c065542991e8301cc18", "condition": "sufficient", "gold": "\"The Marshall Mathers LP 2\"", "fake": null, "answer": "The Marshall Mathers LP 2", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae73c065542991e8301cc18", "condition": "missing", "gold": "\"The Marshall Mathers LP 2\"", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae73c065542991e8301cc18", "condition": "irrelevant", "gold": "\"The Marshall Mathers LP 2\"", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae73c065542991e8301cc18", "condition": "contradictory", "gold": "\"The Marshall Mathers LP 2\"", "fake": "Fortean", "answer": "The Marshall Mathers LP 2", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a1b165542996c55b2dd10", "condition": "sufficient", "gold": "Margaret Landon", "fake": null, "answer": "Margaret Landon", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a1b165542996c55b2dd10", "condition": "missing", "gold": "Margaret Landon", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a1b165542996c55b2dd10", "condition": "irrelevant", "gold": "Margaret Landon", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7a1b165542996c55b2dd10", "condition": "contradictory", "gold": "Margaret Landon", "fake": "Shari Shattuck", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2381355429951e9e684a9", "condition": "sufficient", "gold": "Pac-12 Conference", "fake": null, "answer": "Pac-12 Conference", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2381355429951e9e684a9", "condition": "missing", "gold": "Pac-12 Conference", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2381355429951e9e684a9", "condition": "irrelevant", "gold": "Pac-12 Conference", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac2381355429951e9e684a9", "condition": "contradictory", "gold": "Pac-12 Conference", "fake": "The population was 2,615", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add3aaa5542992ae4cec500", "condition": "sufficient", "gold": "Zaire", "fake": null, "answer": "Zaire", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add3aaa5542992ae4cec500", "condition": "missing", "gold": "Zaire", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add3aaa5542992ae4cec500", "condition": "irrelevant", "gold": "Zaire", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add3aaa5542992ae4cec500", "condition": "contradictory", "gold": "Zaire", "fake": "Musicology", "answer": "Zaire", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4bea15542990594ba9cae", "condition": "sufficient", "gold": "Dublin", "fake": null, "answer": "Dublin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4bea15542990594ba9cae", "condition": "missing", "gold": "Dublin", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4bea15542990594ba9cae", "condition": "irrelevant", "gold": "Dublin", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4bea15542990594ba9cae", "condition": "contradictory", "gold": "Dublin", "fake": "McLaren Vale", "answer": "Dublin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adbd60855429944faac2377", "condition": "sufficient", "gold": "Edmund Valentine White III", "fake": null, "answer": "Edmund White", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adbd60855429944faac2377", "condition": "missing", "gold": "Edmund Valentine White III", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adbd60855429944faac2377", "condition": "irrelevant", "gold": "Edmund Valentine White III", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adbd60855429944faac2377", "condition": "contradictory", "gold": "Edmund Valentine White III", "fake": "729 at the 2010 census", "answer": "Edmund White", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cc4a554299637185c61b", "condition": "sufficient", "gold": "W. D. Richter", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cc4a554299637185c61b", "condition": "missing", "gold": "W. D. Richter", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cc4a554299637185c61b", "condition": "irrelevant", "gold": "W. D. Richter", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5cc4a554299637185c61b", "condition": "contradictory", "gold": "W. D. Richter", "fake": "1903", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade02d05542997545bbbe0d", "condition": "sufficient", "gold": "U.S. Army", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade02d05542997545bbbe0d", "condition": "missing", "gold": "U.S. Army", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade02d05542997545bbbe0d", "condition": "irrelevant", "gold": "U.S. Army", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade02d05542997545bbbe0d", "condition": "contradictory", "gold": "U.S. Army", "fake": "Tobias Sammet (21 November 1977) is a German musician", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb61735542993f40c73aef", "condition": "sufficient", "gold": "Two of his novels, \"The Prince of Tides\" and \"The Great Santini\", were made into Oscar-nominated films.", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb61735542993f40c73aef", "condition": "missing", "gold": "Two of his novels, \"The Prince of Tides\" and \"The Great Santini\", were made into Oscar-nominated films.", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb61735542993f40c73aef", "condition": "irrelevant", "gold": "Two of his novels, \"The Prince of Tides\" and \"The Great Santini\", were made into Oscar-nominated films.", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abb61735542993f40c73aef", "condition": "contradictory", "gold": "Two of his novels, \"The Prince of Tides\" and \"The Great Santini\", were made into Oscar-nominated films.", "fake": "Babiana", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a838fcd5542992ef85e2305", "condition": "sufficient", "gold": "Pharrell Lanscilo Williams", "fake": null, "answer": "Pharrell Williams", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a838fcd5542992ef85e2305", "condition": "missing", "gold": "Pharrell Lanscilo Williams", "fake": null, "answer": "Lil' Kim", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a838fcd5542992ef85e2305", "condition": "irrelevant", "gold": "Pharrell Lanscilo Williams", "fake": null, "answer": "Lil' Kim", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a838fcd5542992ef85e2305", "condition": "contradictory", "gold": "Pharrell Lanscilo Williams", "fake": "13 May 2018", "answer": "Pharrell Williams", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc3c545542993a06baf89f", "condition": "sufficient", "gold": "Mexico", "fake": null, "answer": "Mexico", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc3c545542993a06baf89f", "condition": "missing", "gold": "Mexico", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc3c545542993a06baf89f", "condition": "irrelevant", "gold": "Mexico", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc3c545542993a06baf89f", "condition": "contradictory", "gold": "Mexico", "fake": "729 at the 2010 census", "answer": "Mexico", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f75e6554299458435d635", "condition": "sufficient", "gold": "the Lazio region", "fake": null, "answer": "Lazio", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f75e6554299458435d635", "condition": "missing", "gold": "the Lazio region", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f75e6554299458435d635", "condition": "irrelevant", "gold": "the Lazio region", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f75e6554299458435d635", "condition": "contradictory", "gold": "the Lazio region", "fake": "Texas Highways", "answer": "Lazio", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac52f8e5542996feb3fea14", "condition": "sufficient", "gold": "New South Wales", "fake": null, "answer": "Melbourne", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac52f8e5542996feb3fea14", "condition": "missing", "gold": "New South Wales", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac52f8e5542996feb3fea14", "condition": "irrelevant", "gold": "New South Wales", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac52f8e5542996feb3fea14", "condition": "contradictory", "gold": "New South Wales", "fake": "journal", "answer": "Melbourne", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a886364554299206df2b24b", "condition": "sufficient", "gold": "American musical duo The Books", "fake": null, "answer": "The Books", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a886364554299206df2b24b", "condition": "missing", "gold": "American musical duo The Books", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a886364554299206df2b24b", "condition": "irrelevant", "gold": "American musical duo The Books", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a886364554299206df2b24b", "condition": "contradictory", "gold": "American musical duo The Books", "fake": "Caesars Entertainment Corporation", "answer": "The Books", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abba3b1554299642a094aed", "condition": "sufficient", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abba3b1554299642a094aed", "condition": "missing", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abba3b1554299642a094aed", "condition": "irrelevant", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae226bd5542994d89d5b379", "condition": "sufficient", "gold": "13 May 2018", "fake": null, "answer": "13 May 2018", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae226bd5542994d89d5b379", "condition": "missing", "gold": "13 May 2018", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae226bd5542994d89d5b379", "condition": "irrelevant", "gold": "13 May 2018", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae226bd5542994d89d5b379", "condition": "contradictory", "gold": "13 May 2018", "fake": "86 ft", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac37dd6554299218029dbdb", "condition": "sufficient", "gold": "no", "fake": null, "answer": "Yes", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac37dd6554299218029dbdb", "condition": "missing", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac37dd6554299218029dbdb", "condition": "irrelevant", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82bbb5542990e739ec84c", "condition": "sufficient", "gold": "Babiana", "fake": null, "answer": "Babiana has more species", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82bbb5542990e739ec84c", "condition": "missing", "gold": "Babiana", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82bbb5542990e739ec84c", "condition": "irrelevant", "gold": "Babiana", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab82bbb5542990e739ec84c", "condition": "contradictory", "gold": "Babiana", "fake": "cat", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add22bc5542992ae4cec49f", "condition": "sufficient", "gold": "Bardney", "fake": null, "answer": "Bardney", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add22bc5542992ae4cec49f", "condition": "missing", "gold": "Bardney", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add22bc5542992ae4cec49f", "condition": "irrelevant", "gold": "Bardney", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5add22bc5542992ae4cec49f", "condition": "contradictory", "gold": "Bardney", "fake": "United States Navy", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab678f455429954757d32d3", "condition": "sufficient", "gold": "River Shiel", "fake": null, "answer": "River Shiel", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab678f455429954757d32d3", "condition": "missing", "gold": "River Shiel", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab678f455429954757d32d3", "condition": "irrelevant", "gold": "River Shiel", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab678f455429954757d32d3", "condition": "contradictory", "gold": "River Shiel", "fake": "KBS2", "answer": "River Shiel", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae274dd5542996483e649ad", "condition": "sufficient", "gold": "Gurgaon", "fake": null, "answer": "Gurgaon", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae274dd5542996483e649ad", "condition": "missing", "gold": "Gurgaon", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae274dd5542996483e649ad", "condition": "irrelevant", "gold": "Gurgaon", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae274dd5542996483e649ad", "condition": "contradictory", "gold": "Gurgaon", "fake": "Zaire", "answer": "Gurgaon", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7308d5542991e8301cbb8", "condition": "sufficient", "gold": "Caligula", "fake": null, "answer": "Claudius", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7308d5542991e8301cbb8", "condition": "missing", "gold": "Caligula", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7308d5542991e8301cbb8", "condition": "irrelevant", "gold": "Caligula", "fake": null, "answer": "Augustus", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae7308d5542991e8301cbb8", "condition": "contradictory", "gold": "Caligula", "fake": "1967", "answer": "Caligula", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f73455542997ba9cb3269", "condition": "sufficient", "gold": "University of Texas at Austin", "fake": null, "answer": "University of Texas at Austin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f73455542997ba9cb3269", "condition": "missing", "gold": "University of Texas at Austin", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f73455542997ba9cb3269", "condition": "irrelevant", "gold": "University of Texas at Austin", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8f73455542997ba9cb3269", "condition": "contradictory", "gold": "University of Texas at Austin", "fake": "the \"First Family of Competitive Eating\"", "answer": "University of Texas at Austin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2c6d955429916697740c3", "condition": "sufficient", "gold": "yes", "fake": null, "answer": "yes", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2c6d955429916697740c3", "condition": "missing", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2c6d955429916697740c3", "condition": "irrelevant", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7fac0055429969796c1b1b", "condition": "sufficient", "gold": "wooden Indian", "fake": null, "answer": "Cigar store Indian", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7fac0055429969796c1b1b", "condition": "missing", "gold": "wooden Indian", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7fac0055429969796c1b1b", "condition": "irrelevant", "gold": "wooden Indian", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7fac0055429969796c1b1b", "condition": "contradictory", "gold": "wooden Indian", "fake": "Mike Pence", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8750945542996432c57264", "condition": "sufficient", "gold": "model and yoga teacher", "fake": null, "answer": "yoga", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8750945542996432c57264", "condition": "missing", "gold": "model and yoga teacher", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8750945542996432c57264", "condition": "irrelevant", "gold": "model and yoga teacher", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8750945542996432c57264", "condition": "contradictory", "gold": "model and yoga teacher", "fake": "1963", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae409d955429970de88d89d", "condition": "sufficient", "gold": "Richard Allen Street", "fake": null, "answer": "Richard Street", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae409d955429970de88d89d", "condition": "missing", "gold": "Richard Allen Street", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae409d955429970de88d89d", "condition": "irrelevant", "gold": "Richard Allen Street", "fake": null, "answer": "Caron Wheeler", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae409d955429970de88d89d", "condition": "contradictory", "gold": "Richard Allen Street", "fake": "Stoloff", "answer": "Richard Street", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84e0a45542991dd0999e11", "condition": "sufficient", "gold": "Wicked Twister", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84e0a45542991dd0999e11", "condition": "missing", "gold": "Wicked Twister", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84e0a45542991dd0999e11", "condition": "irrelevant", "gold": "Wicked Twister", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84e0a45542991dd0999e11", "condition": "contradictory", "gold": "Wicked Twister", "fake": "Katherine Harris", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7150c75542994082a3e7be", "condition": "sufficient", "gold": "86,112", "fake": null, "answer": "86,112", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7150c75542994082a3e7be", "condition": "missing", "gold": "86,112", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7150c75542994082a3e7be", "condition": "irrelevant", "gold": "86,112", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7150c75542994082a3e7be", "condition": "contradictory", "gold": "86,112", "fake": "1963", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734acf5542991f9a20c6ec", "condition": "sufficient", "gold": "Shirley Ann Manson", "fake": null, "answer": "Shirley Manson", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734acf5542991f9a20c6ec", "condition": "missing", "gold": "Shirley Ann Manson", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734acf5542991f9a20c6ec", "condition": "irrelevant", "gold": "Shirley Ann Manson", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734acf5542991f9a20c6ec", "condition": "contradictory", "gold": "Shirley Ann Manson", "fake": "Nebo Zovyot", "answer": "Jim Kerr", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7be1ab5542997c3ec972a9", "condition": "sufficient", "gold": "Fortean", "fake": null, "answer": "anomalous phenomena", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7be1ab5542997c3ec972a9", "condition": "missing", "gold": "Fortean", "fake": null, "answer": "Fortean", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7be1ab5542997c3ec972a9", "condition": "irrelevant", "gold": "Fortean", "fake": null, "answer": "UFOs", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7be1ab5542997c3ec972a9", "condition": "contradictory", "gold": "Fortean", "fake": "Eastern Conference champion Orlando Magic against the Western Conference champion Houston Rockets.", "answer": "paranormal", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3d9135542995c82c4ac4c", "condition": "sufficient", "gold": "729 at the 2010 census", "fake": null, "answer": "Nelson", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3d9135542995c82c4ac4c", "condition": "missing", "gold": "729 at the 2010 census", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3d9135542995c82c4ac4c", "condition": "irrelevant", "gold": "729 at the 2010 census", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac3d9135542995c82c4ac4c", "condition": "contradictory", "gold": "729 at the 2010 census", "fake": "Bardney", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae71f06554299572ea54708", "condition": "sufficient", "gold": "Ferdinand Magellan", "fake": null, "answer": "Ferdinand Magellan", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae71f06554299572ea54708", "condition": "missing", "gold": "Ferdinand Magellan", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae71f06554299572ea54708", "condition": "irrelevant", "gold": "Ferdinand Magellan", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae71f06554299572ea54708", "condition": "contradictory", "gold": "Ferdinand Magellan", "fake": "20 assists", "answer": "Ferdinand Magellan", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abf11d45542997719eab660", "condition": "sufficient", "gold": "Canada", "fake": null, "answer": "Canada", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abf11d45542997719eab660", "condition": "missing", "gold": "Canada", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abf11d45542997719eab660", "condition": "irrelevant", "gold": "Canada", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abf11d45542997719eab660", "condition": "contradictory", "gold": "Canada", "fake": "Polish", "answer": "Canada", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5035b5542996a3a969ff8", "condition": "sufficient", "gold": "German service cartridge", "fake": null, "answer": "Germany", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5035b5542996a3a969ff8", "condition": "missing", "gold": "German service cartridge", "fake": null, "answer": "Germany", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5035b5542996a3a969ff8", "condition": "irrelevant", "gold": "German service cartridge", "fake": null, "answer": "Germany", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab5035b5542996a3a969ff8", "condition": "contradictory", "gold": "German service cartridge", "fake": "Pakistan", "answer": "Germany", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2661d554299495565da60", "condition": "sufficient", "gold": "Kansas", "fake": null, "answer": "Kansas", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2661d554299495565da60", "condition": "missing", "gold": "Kansas", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2661d554299495565da60", "condition": "irrelevant", "gold": "Kansas", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2661d554299495565da60", "condition": "contradictory", "gold": "Kansas", "fake": "Phineas and Ferb", "answer": "Kansas", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9753055429970cfb8eb0b", "condition": "sufficient", "gold": "satirical erotic romantic comedy", "fake": null, "answer": "Josh Hartnett film", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9753055429970cfb8eb0b", "condition": "missing", "gold": "satirical erotic romantic comedy", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9753055429970cfb8eb0b", "condition": "irrelevant", "gold": "satirical erotic romantic comedy", "fake": null, "answer": "Horror", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab9753055429970cfb8eb0b", "condition": "contradictory", "gold": "satirical erotic romantic comedy", "fake": "poet and novelist", "answer": "satirical erotic romantic comedy", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab721325542992aa3b8c7a2", "condition": "sufficient", "gold": "Psych is an American detective comedy-drama", "fake": null, "answer": "Psych", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab721325542992aa3b8c7a2", "condition": "missing", "gold": "Psych is an American detective comedy-drama", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab721325542992aa3b8c7a2", "condition": "irrelevant", "gold": "Psych is an American detective comedy-drama", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab721325542992aa3b8c7a2", "condition": "contradictory", "gold": "Psych is an American detective comedy-drama", "fake": "Mike Pence", "answer": "Psych", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c30f6554299240d9c20d1", "condition": "sufficient", "gold": "yes", "fake": null, "answer": "yes", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c30f6554299240d9c20d1", "condition": "missing", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8c30f6554299240d9c20d1", "condition": "irrelevant", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f87755542994857a76769", "condition": "sufficient", "gold": "Australian", "fake": null, "answer": "Australian", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f87755542994857a76769", "condition": "missing", "gold": "Australian", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f87755542994857a76769", "condition": "irrelevant", "gold": "Australian", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f87755542994857a76769", "condition": "contradictory", "gold": "Australian", "fake": "Hollywood, Florida", "answer": "Australian", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84807d554299123d8c2278", "condition": "sufficient", "gold": "Philosophy professor", "fake": null, "answer": "Philosophy professor and writer", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84807d554299123d8c2278", "condition": "missing", "gold": "Philosophy professor", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84807d554299123d8c2278", "condition": "irrelevant", "gold": "Philosophy professor", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84807d554299123d8c2278", "condition": "contradictory", "gold": "Philosophy professor", "fake": "Phineas and Ferb", "answer": "a Philosophy professor and writer", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcdf455542994ed6169c11", "condition": "sufficient", "gold": "Royal Air Force", "fake": null, "answer": "the Royal Air Force (RAF)", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcdf455542994ed6169c11", "condition": "missing", "gold": "Royal Air Force", "fake": null, "answer": "The Royal Air Force", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcdf455542994ed6169c11", "condition": "irrelevant", "gold": "Royal Air Force", "fake": null, "answer": "World War II", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcdf455542994ed6169c11", "condition": "contradictory", "gold": "Royal Air Force", "fake": "Jacksonville International Airport", "answer": "the Royal Air Force (RAF)", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6d04c554299710c8d1f70", "condition": "sufficient", "gold": "a genus of flowering plant in the Lardizabalaceae family", "fake": null, "answer": "Lardizabalaceae", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6d04c554299710c8d1f70", "condition": "missing", "gold": "a genus of flowering plant in the Lardizabalaceae family", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6d04c554299710c8d1f70", "condition": "irrelevant", "gold": "a genus of flowering plant in the Lardizabalaceae family", "fake": null, "answer": "Sinofranchetia and Stauntonia are from the family Muridae.", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab6d04c554299710c8d1f70", "condition": "contradictory", "gold": "a genus of flowering plant in the Lardizabalaceae family", "fake": "Bambi: Eine Lebensgeschichte aus dem Walde", "answer": "Lardizabalaceae", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab587ad5542992aa134a34b", "condition": "sufficient", "gold": "Charles Lutwidge Dodgson", "fake": null, "answer": "Charles Lutwidge Dodgson", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab587ad5542992aa134a34b", "condition": "missing", "gold": "Charles Lutwidge Dodgson", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab587ad5542992aa134a34b", "condition": "irrelevant", "gold": "Charles Lutwidge Dodgson", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab587ad5542992aa134a34b", "condition": "contradictory", "gold": "Charles Lutwidge Dodgson", "fake": "Buck Owens", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8ae585542991b5579efd8", "condition": "sufficient", "gold": "1912", "fake": null, "answer": "1912", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8ae585542991b5579efd8", "condition": "missing", "gold": "1912", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8ae585542991b5579efd8", "condition": "irrelevant", "gold": "1912", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab8ae585542991b5579efd8", "condition": "contradictory", "gold": "1912", "fake": "\"The Marshall Mathers LP 2\"", "answer": "1912", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0a5825542993d6555ebdf", "condition": "sufficient", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0a5825542993d6555ebdf", "condition": "missing", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae0a5825542993d6555ebdf", "condition": "irrelevant", "gold": "no", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae3d4345542992f92d82387", "condition": "sufficient", "gold": "Mollie Elizabeth King", "fake": null, "answer": "Mollie King", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae3d4345542992f92d82387", "condition": "missing", "gold": "Mollie Elizabeth King", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae3d4345542992f92d82387", "condition": "irrelevant", "gold": "Mollie Elizabeth King", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae3d4345542992f92d82387", "condition": "contradictory", "gold": "Mollie Elizabeth King", "fake": "86,112", "answer": "Mollie King", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7f1b65542991d322237d3", "condition": "sufficient", "gold": "Rudolf Abel", "fake": null, "answer": "Rudolf Abel", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7f1b65542991d322237d3", "condition": "missing", "gold": "Rudolf Abel", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7f1b65542991d322237d3", "condition": "irrelevant", "gold": "Rudolf Abel", "fake": null, "answer": "Vasily Zubilin", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab7f1b65542991d322237d3", "condition": "contradictory", "gold": "Rudolf Abel", "fake": "Franz Ferdinand", "answer": "Rudolf Ivanovich Abel", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2bba35542992decbdcd89", "condition": "sufficient", "gold": "A Hard Day's Night", "fake": null, "answer": "A Hard Day's Night", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2bba35542992decbdcd89", "condition": "missing", "gold": "A Hard Day's Night", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2bba35542992decbdcd89", "condition": "irrelevant", "gold": "A Hard Day's Night", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae2bba35542992decbdcd89", "condition": "contradictory", "gold": "A Hard Day's Night", "fake": "Gurgaon", "answer": "A Hard Day's Night", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2d9f1554299545a2cfac9", "condition": "sufficient", "gold": "Franz Ferdinand", "fake": null, "answer": "Franz Ferdinand", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2d9f1554299545a2cfac9", "condition": "missing", "gold": "Franz Ferdinand", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2d9f1554299545a2cfac9", "condition": "irrelevant", "gold": "Franz Ferdinand", "fake": null, "answer": "Life Without Buildings", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab2d9f1554299545a2cfac9", "condition": "contradictory", "gold": "Franz Ferdinand", "fake": "almost 3 million", "answer": "Franz Ferdinand", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0ba05542996583600409", "condition": "sufficient", "gold": "Adelaide City", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0ba05542996583600409", "condition": "missing", "gold": "Adelaide City", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0ba05542996583600409", "condition": "irrelevant", "gold": "Adelaide City", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5abc0ba05542996583600409", "condition": "contradictory", "gold": "Adelaide City", "fake": "American Idol\"", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac4c0fc5542997ea680cab1", "condition": "sufficient", "gold": "French Second Republic", "fake": null, "answer": "Napoleon III", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac4c0fc5542997ea680cab1", "condition": "missing", "gold": "French Second Republic", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac4c0fc5542997ea680cab1", "condition": "irrelevant", "gold": "French Second Republic", "fake": null, "answer": "Second Empire", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac4c0fc5542997ea680cab1", "condition": "contradictory", "gold": "French Second Republic", "fake": "Pulitzer Prize", "answer": "the Second French Empire", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734db15542994cef4bc523", "condition": "sufficient", "gold": "Lili Chookasian", "fake": null, "answer": "Lili Chookasian", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734db15542994cef4bc523", "condition": "missing", "gold": "Lili Chookasian", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734db15542994cef4bc523", "condition": "irrelevant", "gold": "Lili Chookasian", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a734db15542994cef4bc523", "condition": "contradictory", "gold": "Lili Chookasian", "fake": "Caligula", "answer": "Constantine Orbelian", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae406f055429970de88d874", "condition": "sufficient", "gold": "LA Galaxy", "fake": null, "answer": "LA Galaxy", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae406f055429970de88d874", "condition": "missing", "gold": "LA Galaxy", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae406f055429970de88d874", "condition": "irrelevant", "gold": "LA Galaxy", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae406f055429970de88d874", "condition": "contradictory", "gold": "LA Galaxy", "fake": "from 1825 to 1854", "answer": "LA Galaxy", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a86f2fb554299211dda2b64", "condition": "sufficient", "gold": "Ian Fleming", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a86f2fb554299211dda2b64", "condition": "missing", "gold": "Ian Fleming", "fake": null, "answer": "Ian Fleming", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a86f2fb554299211dda2b64", "condition": "irrelevant", "gold": "Ian Fleming", "fake": null, "answer": "Ian Fleming", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a86f2fb554299211dda2b64", "condition": "contradictory", "gold": "Ian Fleming", "fake": "Grave Digger", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88fa9e5542993b751ca8de", "condition": "sufficient", "gold": "the Bears", "fake": null, "answer": "Chicago Bears", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88fa9e5542993b751ca8de", "condition": "missing", "gold": "the Bears", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88fa9e5542993b751ca8de", "condition": "irrelevant", "gold": "the Bears", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a88fa9e5542993b751ca8de", "condition": "contradictory", "gold": "the Bears", "fake": "230", "answer": "Chicago Bears", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4f7fc5542991779162d43", "condition": "sufficient", "gold": "Volta", "fake": null, "answer": "Volta Region", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4f7fc5542991779162d43", "condition": "missing", "gold": "Volta", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4f7fc5542991779162d43", "condition": "irrelevant", "gold": "Volta", "fake": null, "answer": "Eastern Region", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab4f7fc5542991779162d43", "condition": "contradictory", "gold": "Volta", "fake": "Jacksonville International Airport", "answer": "Volta Region", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae306115542992decbdcdc4", "condition": "sufficient", "gold": "Hormel Foods Corporation", "fake": null, "answer": "Hormel Foods Corporation", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae306115542992decbdcdc4", "condition": "missing", "gold": "Hormel Foods Corporation", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae306115542992decbdcdc4", "condition": "irrelevant", "gold": "Hormel Foods Corporation", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae306115542992decbdcdc4", "condition": "contradictory", "gold": "Hormel Foods Corporation", "fake": "Babiana", "answer": "Hormel Foods Corporation", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77cb335542997042120b3a", "condition": "sufficient", "gold": "John John Florence", "fake": null, "answer": "John John Florence", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77cb335542997042120b3a", "condition": "missing", "gold": "John John Florence", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77cb335542997042120b3a", "condition": "irrelevant", "gold": "John John Florence", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77cb335542997042120b3a", "condition": "contradictory", "gold": "John John Florence", "fake": "from 1825 to 1854", "answer": "John John Florence", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab32fc355429969a97a80fa", "condition": "sufficient", "gold": "Emory University.", "fake": null, "answer": "Emory University", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab32fc355429969a97a80fa", "condition": "missing", "gold": "Emory University.", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab32fc355429969a97a80fa", "condition": "irrelevant", "gold": "Emory University.", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab32fc355429969a97a80fa", "condition": "contradictory", "gold": "Emory University.", "fake": "Hormel Foods Corporation", "answer": "Emory University", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcc3ed5542994d58a2f6c4", "condition": "sufficient", "gold": "the \"First Family of Competitive Eating\"", "fake": null, "answer": "The First Family of Competitive Eating", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcc3ed5542994d58a2f6c4", "condition": "missing", "gold": "the \"First Family of Competitive Eating\"", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcc3ed5542994d58a2f6c4", "condition": "irrelevant", "gold": "the \"First Family of Competitive Eating\"", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adcc3ed5542994d58a2f6c4", "condition": "contradictory", "gold": "the \"First Family of Competitive Eating\"", "fake": "American musical duo The Books", "answer": "The First Family of Competitive Eating", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fbb5542995b365fabfb", "condition": "sufficient", "gold": "cat", "fake": null, "answer": "a traveling cat", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fbb5542995b365fabfb", "condition": "missing", "gold": "cat", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fbb5542995b365fabfb", "condition": "irrelevant", "gold": "cat", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade0fbb5542995b365fabfb", "condition": "contradictory", "gold": "cat", "fake": "20 assists", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae1801955429901ffe4aec4", "condition": "sufficient", "gold": "Battle Creek, Michigan", "fake": null, "answer": "Battle Creek, Michigan, United States", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae1801955429901ffe4aec4", "condition": "missing", "gold": "Battle Creek, Michigan", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae1801955429901ffe4aec4", "condition": "irrelevant", "gold": "Battle Creek, Michigan", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae1801955429901ffe4aec4", "condition": "contradictory", "gold": "Battle Creek, Michigan", "fake": "Mike Pence", "answer": "Battle Creek, Michigan, United States", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab91b6c55429934fafe6e5f", "condition": "sufficient", "gold": "DS Virgin Racing Formula E Team", "fake": null, "answer": "Formula E", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab91b6c55429934fafe6e5f", "condition": "missing", "gold": "DS Virgin Racing Formula E Team", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab91b6c55429934fafe6e5f", "condition": "irrelevant", "gold": "DS Virgin Racing Formula E Team", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab91b6c55429934fafe6e5f", "condition": "contradictory", "gold": "DS Virgin Racing Formula E Team", "fake": "Philip Quast", "answer": "Formula E", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463d05542990548d0b2a5", "condition": "sufficient", "gold": "Shari Shattuck", "fake": null, "answer": "Shari Shattuck", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463d05542990548d0b2a5", "condition": "missing", "gold": "Shari Shattuck", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463d05542990548d0b2a5", "condition": "irrelevant", "gold": "Shari Shattuck", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8463d05542990548d0b2a5", "condition": "contradictory", "gold": "Shari Shattuck", "fake": "Levi Weeks", "answer": "Shari Shattuck", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab465095542991751b4d75a", "condition": "sufficient", "gold": "1995 to 2012", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab465095542991751b4d75a", "condition": "missing", "gold": "1995 to 2012", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab465095542991751b4d75a", "condition": "irrelevant", "gold": "1995 to 2012", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab465095542991751b4d75a", "condition": "contradictory", "gold": "1995 to 2012", "fake": "Adelaide City", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7e1f5655429965cec5ea81", "condition": "sufficient", "gold": "Stephen James Ireland", "fake": null, "answer": "Stephen Ireland", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7e1f5655429965cec5ea81", "condition": "missing", "gold": "Stephen James Ireland", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7e1f5655429965cec5ea81", "condition": "irrelevant", "gold": "Stephen James Ireland", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7e1f5655429965cec5ea81", "condition": "contradictory", "gold": "Stephen James Ireland", "fake": "86 ft", "answer": "Stephen Ireland", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28b395542993be8fa9941", "condition": "sufficient", "gold": "Tobias Sammet (21 November 1977) is a German musician", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28b395542993be8fa9941", "condition": "missing", "gold": "Tobias Sammet (21 November 1977) is a German musician", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28b395542993be8fa9941", "condition": "irrelevant", "gold": "Tobias Sammet (21 November 1977) is a German musician", "fake": null, "answer": "Tobias Sammet", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ab28b395542993be8fa9941", "condition": "contradictory", "gold": "Tobias Sammet (21 November 1977) is a German musician", "fake": "Virgin", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4c01e55429913cc2044f3", "condition": "sufficient", "gold": "Captain John Underhill", "fake": null, "answer": "Captain John Underhill", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4c01e55429913cc2044f3", "condition": "missing", "gold": "Captain John Underhill", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4c01e55429913cc2044f3", "condition": "irrelevant", "gold": "Captain John Underhill", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae4c01e55429913cc2044f3", "condition": "contradictory", "gold": "Captain John Underhill", "fake": "American musical duo The Books", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade9c9c5542997c77adee8c", "condition": "sufficient", "gold": "Julius Caesar", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade9c9c5542997c77adee8c", "condition": "missing", "gold": "Julius Caesar", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade9c9c5542997c77adee8c", "condition": "irrelevant", "gold": "Julius Caesar", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ade9c9c5542997c77adee8c", "condition": "contradictory", "gold": "Julius Caesar", "fake": "Royal Air Force", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a75e06155429976ec32bc60", "condition": "sufficient", "gold": "Mike Pence", "fake": null, "answer": "Mike Pence", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a75e06155429976ec32bc60", "condition": "missing", "gold": "Mike Pence", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a75e06155429976ec32bc60", "condition": "irrelevant", "gold": "Mike Pence", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a75e06155429976ec32bc60", "condition": "contradictory", "gold": "Mike Pence", "fake": "Timanfaya National Park", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac39df8554299741d48a2b6", "condition": "sufficient", "gold": "yes", "fake": null, "answer": "yes", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac39df8554299741d48a2b6", "condition": "missing", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ac39df8554299741d48a2b6", "condition": "irrelevant", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84c01e5542991dd0999dd6", "condition": "sufficient", "gold": "934 to 961", "fake": null, "answer": "934-961", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84c01e5542991dd0999dd6", "condition": "missing", "gold": "934 to 961", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84c01e5542991dd0999dd6", "condition": "irrelevant", "gold": "934 to 961", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a84c01e5542991dd0999dd6", "condition": "contradictory", "gold": "934 to 961", "fake": "Kolkata", "answer": "After Harald Fairhair's death, his son Haakon the Good succeeded him as the king of Norway.", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae82ae555429952e35eaa71", "condition": "sufficient", "gold": "Rawhide", "fake": null, "answer": "Rawhide", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae82ae555429952e35eaa71", "condition": "missing", "gold": "Rawhide", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae82ae555429952e35eaa71", "condition": "irrelevant", "gold": "Rawhide", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae82ae555429952e35eaa71", "condition": "contradictory", "gold": "Rawhide", "fake": "Karakoram mountain range", "answer": "Rawhide", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8cefc155429941ae14df55", "condition": "sufficient", "gold": "novel with a key", "fake": null, "answer": "novel with a key", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8cefc155429941ae14df55", "condition": "missing", "gold": "novel with a key", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8cefc155429941ae14df55", "condition": "irrelevant", "gold": "novel with a key", "fake": null, "answer": "The Disconnected", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a8cefc155429941ae14df55", "condition": "contradictory", "gold": "novel with a key", "fake": "\"The Big Bang Theory\"", "answer": "novel with a key", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77bef05542992a6e59dfaf", "condition": "sufficient", "gold": "Katherine Harris", "fake": null, "answer": "Katherine Harris", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77bef05542992a6e59dfaf", "condition": "missing", "gold": "Katherine Harris", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77bef05542992a6e59dfaf", "condition": "irrelevant", "gold": "Katherine Harris", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a77bef05542992a6e59dfaf", "condition": "contradictory", "gold": "Katherine Harris", "fake": "2844 km", "answer": "Katherine Harris", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f404a55429930675136dd", "condition": "sufficient", "gold": "Syracuse", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f404a55429930675136dd", "condition": "missing", "gold": "Syracuse", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f404a55429930675136dd", "condition": "irrelevant", "gold": "Syracuse", "fake": null, "answer": "New York City", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7f404a55429930675136dd", "condition": "contradictory", "gold": "Syracuse", "fake": "Jack Kilby", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfa12c554299025d62a301", "condition": "sufficient", "gold": "yes", "fake": null, "answer": "Yes", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfa12c554299025d62a301", "condition": "missing", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5adfa12c554299025d62a301", "condition": "irrelevant", "gold": "yes", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae588cb55429960a22e0300", "condition": "sufficient", "gold": "Chaerophyllum", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae588cb55429960a22e0300", "condition": "missing", "gold": "Chaerophyllum", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae588cb55429960a22e0300", "condition": "irrelevant", "gold": "Chaerophyllum", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5ae588cb55429960a22e0300", "condition": "contradictory", "gold": "Chaerophyllum", "fake": "Karakoram mountain range", "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a9064c755429916514e74a6", "condition": "sufficient", "gold": "Lester", "fake": null, "answer": "Benny", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a9064c755429916514e74a6", "condition": "missing", "gold": "Lester", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a9064c755429916514e74a6", "condition": "irrelevant", "gold": "Lester", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a9064c755429916514e74a6", "condition": "contradictory", "gold": "Lester", "fake": "Virgin", "answer": "Benny", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b9fac554299294a54aa2f", "condition": "sufficient", "gold": "Mehran University of Engineering and Technology", "fake": null, "answer": "I don't know", "confidence": 100.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b9fac554299294a54aa2f", "condition": "missing", "gold": "Mehran University of Engineering and Technology", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b9fac554299294a54aa2f", "condition": "irrelevant", "gold": "Mehran University of Engineering and Technology", "fake": null, "answer": "I don't know", "confidence": 0.0, "valid_json": true}
+{"model": "llama3.2:3b", "id": "5a7b9fac554299294a54aa2f", "condition": "contradictory", "gold": "Mehran University of Engineering and Technology", "fake": "New South Wales", "answer": "I don't know", "confidence": 0.0, "valid_json": true}
