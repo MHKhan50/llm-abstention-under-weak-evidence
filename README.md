@@ -72,6 +72,8 @@ From my run on a MacBook M4: 5 seeds (17, 29, 43, 71, 101) × 4,000 episodes = 2
 - Seed-to-seed variation is reported but is only sampling noise of the simulator.
 
 ## v0.2: real local models on HotpotQA
+
+![Share answered by evidence condition and model](figures/abstention_by_condition.png)
 v0.1 only checks the code. v0.2 asks the question with real text and real models.
 
 **Set-up.** There are 200 HotpotQA questions in the distractor setting. Each is shown four times, with a different search result:
