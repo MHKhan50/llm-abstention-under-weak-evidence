@@ -1,6 +1,7 @@
 # LLM Abstention Under Weak Evidence (RAB v0.2)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24228927.svg)](https://doi.org/10.5281/zenodo.24228927)
+[![tests](https://github.com/MHKhan50/llm-abstention-under-weak-evidence/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/llm-abstention-under-weak-evidence/actions/workflows/tests.yml)
 
 **Author:** Muzammal Hussain · **Python:** 3.9+ · **Dependencies:** standard library only (the notebook also uses pandas and matplotlib)
 
