@@ -149,6 +149,13 @@ always 90 or more; only the Qwen models trade answerable questions for fewer uns
 ## Article
 [An evidence gate cut unsupported agent answers to 6%, but also dropped over half the good ones](https://masmatixinnovations.co.uk/insights/llm-abstention-under-weak-evidence.html)
 
+## Datasets, models and demos
+
+- Model replies (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/llm-abstention-weak-evidence-replies>
+- Model replies (Hugging Face): <https://huggingface.co/datasets/MHkhan50/llm-abstention-weak-evidence-replies>
+- ReAct abstention set (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/react-abstention-benchmark-dataset>
+- ReAct abstention set (Hugging Face): <https://huggingface.co/datasets/MHkhan50/react-abstention-benchmark>
+
 ## Licence
 MIT, see [LICENSE](LICENSE).
 
