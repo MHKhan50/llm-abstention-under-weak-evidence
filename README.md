@@ -69,8 +69,8 @@ From my run on a MacBook M4: 5 seeds (17, 29, 43, 71, 101) × 4,000 episodes = 2
 
 ![v0.1: coverage, unsupported answers and accuracy as the evidence threshold rises](figures/threshold_sweep.png)
 
-*From `outputs/threshold_sweep.csv`. Unsupported answers reach zero only at 0.80, where three in four answerable
-questions are already refused.*
+*From `outputs/threshold_sweep.csv`. Unsupported answers reach zero only at 0.80, where four in five answerable
+questions (81%) are already refused.*
 
 ## Limitations
 - No language model, no real tool output, no text: relevance and consistency are given as numbers, while a real agent has to judge them from text.
