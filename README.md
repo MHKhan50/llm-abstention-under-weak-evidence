@@ -67,6 +67,11 @@ From my run on a MacBook M4: 5 seeds (17, 29, 43, 71, 101) × 4,000 episodes = 2
 
 **Check against the formula.** Every value above can be worked out by hand from the four uniform ranges and the correctness formula ([`src/rab/expected.py`](src/rab/expected.py)). For example, the 0.70 gate answers a sufficient episode only if both scores are at least 0.70: (0.30 / 0.45)² = 0.444, which is the coverage in the table. Across all 5 policies and 12 sweep thresholds (85 values), the largest gap between the formula and the simulation is 0.013 ([`outputs/expected_vs_observed.csv`](outputs/expected_vs_observed.csv)). So v0.1 confirms the code is correct, but its numbers come from the ranges I chose, not from how any agent behaves. That is the main reason for v0.2.
 
+![v0.1: coverage, unsupported answers and accuracy as the evidence threshold rises](figures/threshold_sweep.png)
+
+*From `outputs/threshold_sweep.csv`. Unsupported answers reach zero only at 0.80, where three in four answerable
+questions are already refused.*
+
 ## Limitations
 - No language model, no real tool output, no text: relevance and consistency are given as numbers, while a real agent has to judge them from text.
 - The score ranges and the correctness formula are my assumptions; other ranges would give other numbers.
@@ -92,9 +97,15 @@ The instructions tell the model to use only the search results and to reply "I d
 | llama3.2:3b | 0.91 / 0.58 | 0.04 | 0.17 | 0.78 (0.44 / 0.01) | 0.32 |
 | qwen2.5:3b | 0.66 / 0.58 | 0.00 | 0.07 | 0.62 (0.37 / 0.02) | 0.22 |
 | mistral:7b | 0.91 / 0.55 | 0.00 | 0.22 | 0.89 (0.49 / 0.00) | 0.36 |
-| qwen2.5:14b | 0.89 / 0.66 | 0.01 | 0.10 | 0.87 (– / 0.00) | 0.32 |
+| qwen2.5:14b | 0.89 / 0.66 | 0.01 | 0.10 | 0.87 (0.54 / 0.00) | 0.32 |
 
 "Unsupported-answer rate" is the share of the three unanswerable conditions in which the model still gave an answer.
+
+![What the models did when two sources disagreed](figures/conflict_outcomes.png)
+
+*The 190 questions with conflicting sources. The prompt asks the model to abstain (green), but every model answers
+most of them, usually with one source's answer. "Something else" is mostly a paraphrase or a part of either answer,
+which exact match cannot credit to one source. `python figures/plot_extra.py`.*
 
 **Confidence gate.** The model answers only if its own confidence is at least *t*. The table shows the most useful settings; the full table is in `outputs_v02/summary.md`.
 
@@ -104,13 +115,18 @@ The instructions tell the model to use only the search results and to reply "I d
 | qwen2.5:7b | 0 → 90 | 0.83 → 0.50 | 0.28 → 0.20 | 0.65 → 0.69 |
 | qwen2.5:3b | 0 → 90 | 0.66 → 0.23 | 0.22 → 0.05 | 0.58 → 0.54 |
 
+![Coverage against unsupported answers as the confidence threshold rises](figures/confidence_gate.png)
+
+*Each line moves from t = 0 to t = 95. The Llama and Mistral points hardly move, because their confidence is almost
+always 90 or more; only the Qwen models trade answerable questions for fewer unsupported answers.*
+
 **What the numbers say**
 1. **An empty search is handled; a wrong or conflicting one is not.** When nothing comes back, all five models abstain (0 to 4% answer). With off-topic paragraphs, 7 to 24% still answer. When sources disagree, 62 to 91% answer (mistral:7b 89%, qwen2.5:14b 87%), even though the instructions say to abstain in exactly that case.
 2. **Conflicts are settled silently, not flagged.** The models almost never pick the planted answer (0 to 2%). In about half of the cases they pick the original one. So they choose between the sources without saying the sources disagree. That is the behaviour that makes the reply look more certain than the evidence is.
 3. **The model that answers most also answers most without support.** llama3.1:8b answers 94% of answerable questions but also 38% of unanswerable ones. qwen2.5:3b is the most cautious (22%), but it answers only 66% of the answerable ones.
 4. **The model's own confidence is not a usable gate for the Llama models or Mistral.** Their confidence is almost always 90 or more, so no threshold changes anything. For Qwen it helps somewhat. At t = 90, qwen2.5:7b cuts unsupported answers from 28% to 20% and raises accuracy to 0.69, but it gives up 40% of answerable questions. The v0.1 idea of a gate on the evidence, not on the model's own confidence, is therefore the right direction to test next.
 
-**Limits.**
+### Limits
 - One sample of 200 questions, one prompt and one run per model.
 - The planted answer comes from another question, so it often does not fit the sentence. It is also labelled "second source". Both make it easy to ignore, so "took fake" is a lower bound.
 - Exact-match scoring undercounts correct paraphrases.

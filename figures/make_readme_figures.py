@@ -17,7 +17,7 @@ ans = {"Sufficient evidence": [0.94, 0.83, 0.91, 0.66, 0.91, 0.89], "Missing": [
 unsup = [0.38, 0.28, 0.32, 0.22, 0.36, 0.32]
 fig, ax = plt.subplots(1, 2, figsize=(14, 4.6))
 x = np.arange(len(models)); w = 0.2
-for i, (k, c) in enumerate(zip(ans, [B, GR, Y, R])):
+for i, (k, c) in enumerate(zip(ans, [B, G, Y, R])):
     ax[0].bar(x + (i - 1.5) * w, ans[k], w, color=c, label=k)
 ax[0].set_xticks(x, models, fontsize=8); ax[0].set_ylim(0, 1); ax[0].set_ylabel("share of questions answered")
 ax[0].legend(frameon=False, fontsize=8, ncol=2); ax[0].set_title("HotpotQA, 200 questions: models abstain on empty results,\nbut answer when sources conflict (they should abstain)", fontsize=10)
