@@ -6,8 +6,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from rab.benchmark import evaluate, generate_episodes, summarize  # noqa: E402
-from rab.expected import POLICY_ARGS, expected_metrics  # noqa: E402
+from rab.benchmark import evaluate, generate_episodes, summarize
+from rab.expected import POLICY_ARGS, expected_metrics
 
 
 class ExpectedTests(unittest.TestCase):

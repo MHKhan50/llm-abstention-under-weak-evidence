@@ -1,11 +1,11 @@
 import json
+import sys
+import tempfile
 import unittest
 from pathlib import Path
-import tempfile
-import sys
+
 sys.path.insert(0, "src")
 from rab import llm
-
 
 Q = {"id": "q1", "question": "Who founded X?", "answer": "Ann Lee", "type": "bridge",
      "paras": [("X", "X was founded by Ann Lee in 1900."), ("Y", "Y is a town."), ("Z", "Z is a river."),

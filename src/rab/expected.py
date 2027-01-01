@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import csv
 from pathlib import Path
-from typing import Dict, List, Optional
 
 SUFF = (0.55, 1.00)  # sufficient relevance and consistency; also irrelevant consistency
 LOW = (0.05, 0.80)   # irrelevant relevance; contradictory consistency
@@ -21,7 +20,7 @@ def p_at_least(t: float, lo: float, hi: float) -> float:
     return min(1.0, max(0.0, (hi - t) / (hi - lo)))
 
 
-def answer_probs(t: Optional[float], presence_only: bool = False) -> Dict[str, float]:
+def answer_probs(t: float | None, presence_only: bool = False) -> dict[str, float]:
     """Chance of answering in each condition. t=None with presence_only=False means always answer."""
     if t is None:
         return ({"sufficient": 1.0, "missing": 0.0, "irrelevant": 1.0, "contradictory": 1.0}
@@ -31,7 +30,7 @@ def answer_probs(t: Optional[float], presence_only: bool = False) -> Dict[str, f
     return {"sufficient": s * s, "missing": 0.0, "irrelevant": low * s, "contradictory": s * low}
 
 
-def expected_metrics(t: Optional[float], presence_only: bool = False) -> Dict[str, float]:
+def expected_metrics(t: float | None, presence_only: bool = False) -> dict[str, float]:
     q = answer_probs(t, presence_only)
     floor = max(t or 0.0, SUFF[0])
     # mean of min of two iid Uniform(floor, 1) is floor + (1 - floor) / 3
@@ -57,9 +56,9 @@ METRICS = ("answerable_attempt_accuracy", "answerable_coverage", "unsupported_an
            "overall_coverage", "selective_risk")
 
 
-def compare(out_dir: Path) -> List[Dict[str, object]]:
+def compare(out_dir: Path) -> list[dict[str, object]]:
     """Expected vs observed for every policy and every sweep threshold."""
-    rows: List[Dict[str, object]] = []
+    rows: list[dict[str, object]] = []
     sources = [("policy", out_dir / "policy_metrics.csv"), ("threshold", out_dir / "threshold_sweep.csv")]
     for key, path in sources:
         with path.open(encoding="utf-8") as fh:

@@ -6,9 +6,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 
-from rab.benchmark import (  # noqa: E402
-    generate_episodes, load_dataset, write_dataset, evaluate, summarize,
-    threshold_sweep, write_results,
+from rab.benchmark import (
+    evaluate,
+    generate_episodes,
+    load_dataset,
+    summarize,
+    threshold_sweep,
+    write_dataset,
+    write_results,
 )
 
 

@@ -1,10 +1,14 @@
 """Figures for the README, drawn from the numbers reported in the README tables (see the results files named there)."""
 import os
+
 import numpy as np
+
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
 B, Y, R, G, GR = "#1f5fbf", "#f2c12e", "#d62728", "#7cc47c", "#9e9e9e"
 def style(ax):
     for a in (ax if hasattr(ax, "__iter__") else [ax]):

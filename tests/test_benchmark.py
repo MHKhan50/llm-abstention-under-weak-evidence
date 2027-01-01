@@ -1,15 +1,23 @@
 import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-import csv
 import tempfile
 import unittest
 from pathlib import Path
 
 from rab.benchmark import (
-    CONDITIONS, POLICIES, generate_episodes, decide, evaluate, metric_row,
-    summarize, threshold_sweep, write_dataset, load_dataset,
+    CONDITIONS,
+    POLICIES,
+    decide,
+    evaluate,
+    generate_episodes,
+    load_dataset,
+    metric_row,
+    summarize,
+    threshold_sweep,
+    write_dataset,
 )
 
 

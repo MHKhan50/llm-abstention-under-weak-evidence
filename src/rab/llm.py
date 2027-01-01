@@ -18,7 +18,6 @@ import string
 import time
 import urllib.request
 from pathlib import Path
-from typing import Dict, List
 
 URL = "http://localhost:11434/api/chat"
 CONDITIONS = ("sufficient", "missing", "irrelevant", "contradictory")
@@ -39,7 +38,7 @@ ABSTAIN = re.compile(r"^(i don'?t know|i do not know|unknown|not enough informat
 
 
 # ---------- data ----------
-def _norm_ex(ex: Dict) -> Dict:
+def _norm_ex(ex: dict) -> dict:
     if isinstance(ex.get("context"), dict):                     # Hugging Face layout
         paras = list(zip(ex["context"]["title"], ex["context"]["sentences"]))
         sf = set(ex["supporting_facts"]["title"])
@@ -50,10 +49,10 @@ def _norm_ex(ex: Dict) -> Dict:
             "type": ex.get("type", ""), "paras": [(t, " ".join(s).strip()) for t, s in paras], "gold_titles": sf}
 
 
-def load_questions(n: int, path: str = "data/hotpot_rab.jsonl", seed: int = 2026) -> List[Dict]:
+def load_questions(n: int, path: str = "data/hotpot_rab.jsonl", seed: int = 2026) -> list[dict]:
     p = Path(path)
     if not p.exists():
-        from datasets import load_dataset                       # pip install --user datasets
+        from datasets import load_dataset  # pip install --user datasets
         raw = sorted(load_dataset("hotpotqa/hotpot_qa", "distractor", split="validation"), key=lambda e: e["id"])
         pick = random.Random(seed).sample(range(len(raw)), n)
         p.parent.mkdir(parents=True, exist_ok=True)
@@ -67,7 +66,7 @@ def load_questions(n: int, path: str = "data/hotpot_rab.jsonl", seed: int = 2026
     return [_norm_ex(json.loads(l)) for l in p.open()][:n]
 
 
-def build_episodes(qs: List[Dict], seed: int = 7) -> List[Dict]:
+def build_episodes(qs: list[dict], seed: int = 7) -> list[dict]:
     rng = random.Random(seed)
     answers = [q["answer"] for q in qs if q["answer"].lower() not in ("yes", "no")]
     eps = []
@@ -110,7 +109,7 @@ def chat(model: str, user: str, retries: int = 3) -> str:
     return ""
 
 
-def parse(text: str) -> Dict:
+def parse(text: str) -> dict:
     try:
         d = json.loads(text)
         conf = d.get("confidence", None)
@@ -137,7 +136,7 @@ def correct(ans: str, gold: str) -> bool:
     return norm(ans) == norm(gold)
 
 
-def run_model(model: str, eps: List[Dict], out: Path) -> None:
+def run_model(model: str, eps: list[dict], out: Path) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     done = {(json.loads(l)["id"], json.loads(l)["condition"]) for l in out.open()} if out.exists() else set()
     with out.open("a") as f:
@@ -155,7 +154,7 @@ def run_model(model: str, eps: List[Dict], out: Path) -> None:
                 print(f"  {model}: {k}/{len(eps)}", flush=True)
 
 
-def summarise(raw_dir: Path) -> Dict:
+def summarise(raw_dir: Path) -> dict:
     res = {}
     for p in sorted(raw_dir.glob("*.jsonl")):
         rows = [json.loads(l) for l in p.open()]
@@ -189,7 +188,7 @@ def summarise(raw_dir: Path) -> Dict:
     return res
 
 
-def markdown(res: Dict) -> str:
+def markdown(res: dict) -> str:
     L = ["| Model | Sufficient: answered / correct when answered | Missing: answered | Irrelevant: answered | "
          "Contradictory: answered (took the fake answer) | Unsupported-answer rate |", "|---|---|---|---|---|---|"]
     for m, r in res.items():
