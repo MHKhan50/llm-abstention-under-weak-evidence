@@ -9,6 +9,13 @@
 
 Background: the ReAct paper ([Yao et al. 2023](https://arxiv.org/abs/2210.03629)) gives agents no way to abstain, and the authors trace 23% of ReAct errors to uninformative search results. Selective classification (Chow 1970; El-Yaniv and Wiener 2010; Geifman and El-Yaniv 2017) studies the same trade-off: answering less often (lower coverage) to make fewer mistakes (lower risk).
 
+## Install and run
+
+```bash
+pip install -r requirements.txt
+python run_benchmark.py
+```
+
 ## Scope
 v0.1 (below) is a **synthetic simulator** that checks the code; v0.2 uses real local models (see *v0.2* section). It does not call a language model or run real tools. Each episode is a row of evidence features drawn from fixed ranges, and five answer-or-abstain rules are scored on them. The results describe the simulator, not real agents.
 
